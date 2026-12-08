@@ -45,6 +45,7 @@ async function handleLead(req, res) {
 http.createServer((req, res) => {
   const url = new URL(req.url, "http://x");
   if (url.pathname === "/health") return send(res, 200, "ok");
+  if (url.pathname === "/favicon.ico") { res.writeHead(301, { Location: "/logo.svg" }); return res.end(); }
   if (url.pathname === "/api/aanvraag" && req.method === "POST") return handleLead(req, res);
 
   let p = decodeURIComponent(url.pathname);
@@ -62,7 +63,8 @@ http.createServer((req, res) => {
     }
     res.writeHead(200, {
       "Content-Type": TYPES[path.extname(file)] || "application/octet-stream",
-      "Cache-Control": path.extname(file) === ".html" ? "no-cache" : "public, max-age=3600",
+      "Cache-Control": url.search ? "public, max-age=31536000, immutable" : "no-cache",
+      "Last-Modified": st.mtime.toUTCString(),
     });
     fs.createReadStream(file).pipe(res);
   });

@@ -9,3 +9,5 @@ Statische website van Aivy AI (homepage + landingspagina dakdekkers), geserveerd
 Aanvragen uit het formulier verschijnen in de Railway-logs als `NIEUWE AANVRAAG`. Zet `LEAD_WEBHOOK_URL` om ze ook door te sturen (bijv. naar Make, Zapier of n8n).
 
 Lokaal draaien: `npm start` (poort 8080, of `PORT`).
+
+**Let op bij wijzigingen in CSS of JS:** verhoog het `?v=`-nummer achter `styles.css` en `main.js` in de HTML-bestanden. Die bestanden worden lang gecached; met een nieuw nummer haalt elke browser direct de nieuwe versie op.
