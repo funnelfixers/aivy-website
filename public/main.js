@@ -88,3 +88,32 @@ const CONTACT = {
     });
   });
 }
+
+/* Carrousels */
+{
+  document.querySelectorAll("[data-carousel]").forEach((root) => {
+    const track = root.querySelector(".carousel");
+    const prev = root.querySelector("[data-prev]");
+    const next = root.querySelector("[data-next]");
+    const dots = root.querySelector(".car-dots");
+    const items = Array.from(track.children);
+    if (dots) dots.innerHTML = items.map(() => "<i></i>").join("");
+    const step = () => (items[1] ? items[1].offsetLeft - items[0].offsetLeft : track.clientWidth);
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth - 4;
+      if (prev) prev.disabled = track.scrollLeft <= 4;
+      if (next) next.disabled = track.scrollLeft >= max;
+      if (dots) {
+        const i = Math.round(track.scrollLeft / step());
+        const last = track.scrollLeft >= max ? items.length - 1 : i;
+        dots.querySelectorAll("i").forEach((d, n) => d.classList.toggle("on", n === last));
+      }
+    };
+    if (prev) prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
+    if (next) next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
+    track.addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
+    const ro = new ResizeObserver(update);
+    ro.observe(track);
+    update();
+  });
+}

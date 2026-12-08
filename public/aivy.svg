@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Aivy">
+  <ellipse cx="100" cy="182" rx="52" ry="8" fill="#1f1410" opacity=".12"/>
+  <path d="M37 104C37 8 163 8 163 104" fill="none" stroke="#1f1410" stroke-width="9" stroke-linecap="round"/>
+  <rect x="44" y="46" width="112" height="124" rx="44" fill="#e2512a"/>
+  <path d="M60 64c10-12 26-16 44-16" fill="none" stroke="#f47a54" stroke-width="7" stroke-linecap="round"/>
+  <rect x="26" y="88" width="22" height="38" rx="10" fill="#1f1410"/>
+  <rect x="152" y="88" width="22" height="38" rx="10" fill="#1f1410"/>
+  <path d="M37 124c2 18 18 28 40 28" fill="none" stroke="#1f1410" stroke-width="6" stroke-linecap="round"/>
+  <rect x="74" y="145" width="16" height="12" rx="6" fill="#1f1410"/>
+  <ellipse cx="82" cy="98" rx="9" ry="12" fill="#1f1410"/>
+  <ellipse cx="122" cy="98" rx="9" ry="12" fill="#1f1410"/>
+  <circle cx="85" cy="93" r="3.2" fill="#fff"/>
+  <circle cx="125" cy="93" r="3.2" fill="#fff"/>
+  <ellipse cx="68" cy="120" rx="8" ry="5" fill="#ff9b78"/>
+  <ellipse cx="136" cy="120" rx="8" ry="5" fill="#ff9b78"/>
+  <path d="M88 122q14 14 28 0" fill="none" stroke="#1f1410" stroke-width="5.5" stroke-linecap="round"/>
+</svg>
