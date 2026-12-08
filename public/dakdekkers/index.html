@@ -3,311 +3,337 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aivy voor dakdekkers | Jij staat op het dak, Aivy neemt de telefoon op</title>
-  <meta name="description" content="AI-telefoonassistent voor dakdekkers. Aivy neemt op als jij op het dak staat, scheidt spoedlekkages van offerteaanvragen en stuurt je een samenvatting. Vanaf €299 per maand, geen setupkosten." />
+  <title>Aivy voor dakdekkers | Jij staat op het dak, Aivy neemt op</title>
+  <meta name="description" content="Telefoonassistent voor dakdekkers. Aivy neemt op als jij op het dak staat, herkent spoedlekkages en stuurt je een samenvatting via WhatsApp. Vanaf €299 per maand, geen setupkosten." />
+  <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%235b3df5'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>A</text></svg>" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a href="/" class="logo"><span class="logo-mark">A</span>Aivy <span style="font-weight:500;color:var(--ink-soft);font-size:1rem">voor dakdekkers</span></a>
-      <button class="menu-toggle" aria-label="Menu openen">☰</button>
-      <nav class="nav-links">
-        <a href="#hoe-het-werkt">Hoe het werkt</a>
-        <a href="#pakketten">Pakketten</a>
+  <header class="top">
+    <div class="wrap nav">
+      <a href="/" class="logo" aria-label="Aivy, naar de homepage">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#e2512a"/><g fill="#fff"><rect x="7" y="17" width="3.6" height="6" rx="1.8"/><rect x="12.6" y="13" width="3.6" height="14" rx="1.8"/><rect x="18.2" y="9" width="3.6" height="22" rx="1.8"/><rect x="23.8" y="13" width="3.6" height="14" rx="1.8"/><rect x="29.4" y="16" width="3.6" height="8" rx="1.8"/></g></svg>
+        <b>aivy</b>
+      </a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="menu">
+        <a href="#zo-werkt-het">Zo werkt het</a>
+        <a href="#rekenen">Reken het uit</a>
+        <a href="#prijzen">Prijzen</a>
         <a href="#vragen">Vragen</a>
         <a href="/">Andere branches</a>
-        <a href="#gratis-test" class="btn btn-primary btn-sm">Gratis test</a>
+        <a href="#gratis-test" class="btn main small">Gratis test aanvragen</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">Voor dakdekkersbedrijven met 2 tot 20 medewerkers</span>
-          <h1>Jij staat op het dak. <span>Aivy neemt de telefoon op.</span></h1>
-          <p class="lead">Geen gemiste lekkagemeldingen en offerteaanvragen meer. Aivy neemt op, stelt de juiste vragen en stuurt je direct een samenvatting. Spoed bovenaan, prijsvragers onderaan.</p>
-          <div class="btn-row">
-            <a href="#gratis-test" class="btn btn-primary">Vraag de gratis gemiste-oproepentest aan</a>
-            <a href="#pakketten" class="btn btn-ghost">Bekijk de pakketten</a>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="kicker"><i></i>Voor dakdekkers met 2 tot 20 man</span>
+          <h1>Jij staat op het dak. Aivy neemt op.</h1>
+          <p class="intro">Lekkages en offerteaanvragen komen binnen als jij geen hand vrij hebt. Aivy neemt op, vraagt door en stuurt je een samenvatting met spoed bovenaan. Jij belt terug wanneer het uitkomt.</p>
+          <div class="btns">
+            <a href="#gratis-test" class="btn main">Vraag de gratis gemiste-oproepentest aan</a>
+            <a href="#prijzen" class="btn line">Bekijk de prijzen</a>
           </div>
-          <p class="hero-note">Geen setupkosten. Wij richten alles voor je in.</p>
-        </div>
-
-        <div class="mock" aria-label="Voorbeeld van een samenvatting">
-          <div class="mock-label"><span>Voorbeeld samenvatting</span><span>💬 WhatsApp</span></div>
-          <div class="wa" style="margin-bottom:12px">
-            <strong>🔴 SPOED: lekkage</strong>
-            <ul>
-              <li>Water komt binnen via plafond slaapkamer</li>
-              <li>Plat dak, Amersfoort</li>
-              <li>Beller: mevrouw De Vries, 06-…</li>
-              <li>Wil vandaag nog iemand langs</li>
-            </ul>
-            <p style="margin:10px 0 0"><span class="tag hot">SPOED</span></p>
-          </div>
-          <div class="wa">
-            <strong>🟡 Offerte: dakrenovatie</strong>
-            <ul>
-              <li>Pannendak vervangen, rijtjeshuis</li>
-              <li>Hilversum, gewenst dit voorjaar</li>
-              <li>Vraagt ook 2 andere offertes op</li>
-            </ul>
-            <p style="margin:10px 0 0"><span class="tag warm">Warm</span></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROBLEEM -->
-    <section class="section alt">
-      <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow">Herkenbaar?</span>
-          <h2>Op het dak kun je niet opnemen</h2>
-          <p class="lead">Met een boor in je hand op een steiger ga je niet bellen. Maar een klant met een lekkage wacht niet tot jij 's avonds terugbelt.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <div class="icon">💧</div>
-            <h3>Spoed mis je het hardst</h3>
-            <p>Bij een lekkage belt een klant meerdere dakdekkers. Wie het eerst reageert, krijgt meestal de klus.</p>
-          </div>
-          <div class="card">
-            <div class="icon">🪜</div>
-            <h3>Telefoon tijdens het werk</h3>
-            <p>Elke keer van het dak af of je handschoenen uit om op te nemen. Dat kost tijd en het is niet veilig.</p>
-          </div>
-          <div class="card">
-            <div class="icon">📋</div>
-            <h3>Offertes die niets opleveren</h3>
-            <p>Langsrijden voor een klus die te klein is, buiten je regio ligt of waar de klant alleen prijzen vergelijkt.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- HOE HET WERKT -->
-    <section class="section" id="hoe-het-werkt">
-      <div class="container split">
-        <div>
-          <span class="eyebrow">Hoe het werkt</span>
-          <h2>Aivy stelt de vragen die jij ook zou stellen</h2>
-          <p class="lead">We stemmen de vragen af op jouw bedrijf: welk werk je doet, in welke regio je werkt en wat voor jou een goede klus is.</p>
-          <p>Na het gesprek krijg je direct een samenvatting met een duidelijke inschatting:</p>
-          <p>
-            <span class="tag hot">SPOED</span>
-            <span class="tag warm">Warm</span>
-            <span class="tag cool">Lauw</span>
-            <span class="tag cold">Koud</span>
-          </p>
-          <p>Zo zie je in één oogopslag wie je nu moet bellen en wie kan wachten.</p>
-        </div>
-        <div class="card">
-          <h3>Waar Aivy bijvoorbeeld naar vraagt</h3>
-          <ul class="checks">
-            <li>Wat voor werk: lekkage, renovatie, onderhoud, dakgoot of nieuw dak</li>
-            <li>Plat dak of schuin dak, en wat voor woning of pand</li>
-            <li>Is er nu acute schade of lekkage? Dan volgt de spoedroute</li>
-            <li>Plaats of postcode, zodat je ziet of het in je werkgebied ligt</li>
-            <li>Wanneer de klant het werk uitgevoerd wil hebben</li>
-            <li>Naam en terugbelnummer</li>
+          <ul class="assure">
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Vanaf €299 per maand</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Geen setupkosten</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Je eigen nummer blijft</li>
           </ul>
         </div>
+
+        <div class="hero-art roof-art">
+          <svg class="pattern" style="opacity:1" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <pattern id="pannen" width="64" height="72" patternUnits="userSpaceOnUse">
+                <rect width="64" height="72" fill="#c9431f"/>
+                <path d="M0 0h32v26a16 10 0 0 1-32 0z" fill="#e2512a"/>
+                <path d="M32 0h32v26a16 10 0 0 1-32 0z" fill="#d84a24"/>
+                <path d="M-16 36h32v26a16 10 0 0 1-32 0z" fill="#dc4d27"/>
+                <path d="M16 36h32v26a16 10 0 0 1-32 0z" fill="#e2512a"/>
+                <path d="M48 36h32v26a16 10 0 0 1-32 0z" fill="#d84a24"/>
+                <path d="M2 2h3v22" stroke="#ef7a52" stroke-width="2" fill="none" opacity=".6"/>
+                <path d="M18 38h3v22" stroke="#ef7a52" stroke-width="2" fill="none" opacity=".6"/>
+              </pattern>
+            </defs>
+            <rect width="600" height="800" fill="url(#pannen)"/>
+          </svg>
+          <div class="phone" role="img" aria-label="Voorbeeld: samenvattingen van Aivy voor een dakdekker in WhatsApp">
+            <div class="screen">
+              <div class="status"><span>10:14</span><span class="island"></span><span class="icons"><svg width="16" height="11" viewBox="0 0 16 11"><rect x="0" y="7" width="3" height="4" rx="1" fill="#1b1411"/><rect x="4.3" y="5" width="3" height="6" rx="1" fill="#1b1411"/><rect x="8.6" y="2.5" width="3" height="8.5" rx="1" fill="#1b1411"/><rect x="12.9" y="0" width="3" height="11" rx="1" fill="#1b1411"/></svg><svg width="24" height="11" viewBox="0 0 24 11"><rect x=".5" y=".5" width="20" height="10" rx="3" fill="none" stroke="#1b1411"/><rect x="2" y="2" width="14" height="7" rx="1.5" fill="#1b1411"/><rect x="21.5" y="3.5" width="2" height="4" rx="1" fill="#1b1411"/></svg></span></div>
+              <div class="app-bar">
+                <span class="av"><svg viewBox="0 0 40 40"><g fill="#fff"><rect x="7" y="17" width="3.6" height="6" rx="1.8"/><rect x="12.6" y="13" width="3.6" height="14" rx="1.8"/><rect x="18.2" y="9" width="3.6" height="22" rx="1.8"/><rect x="23.8" y="13" width="3.6" height="14" rx="1.8"/><rect x="29.4" y="16" width="3.6" height="8" rx="1.8"/></g></svg></span>
+                <div><b>Aivy</b><small>3 nieuwe gesprekken</small></div>
+              </div>
+              <div class="chat">
+                <span class="day">Vandaag</span>
+                <div class="msg">
+                  <div class="t"><b>Lekkage slaapkamer</b><span class="pill hot">Spoed</span></div>
+                  <ul>
+                    <li>Water door plafond, sinds de bui van vannacht</li>
+                    <li>Plat dak, Amersfoort</li>
+                    <li>Mevr. De Vries, wil vandaag iemand langs</li>
+                  </ul>
+                  <span class="time">10:02</span>
+                </div>
+                <div class="msg">
+                  <div class="t"><b>Dak vervangen</b><span class="pill warm">Warm</span></div>
+                  <ul>
+                    <li>Pannendak rijtjeshuis, ca. 60 m²</li>
+                    <li>Hilversum, gewenst dit voorjaar</li>
+                    <li>Vraagt 2 andere offertes op</li>
+                  </ul>
+                  <span class="time">09:31</span>
+                </div>
+                <div class="msg">
+                  <div class="t"><b>Dakgoot schoonmaken</b><span class="pill cool">Lauw</span></div>
+                  <ul>
+                    <li>Eenmalig, Baarn</li>
+                  </ul>
+                  <span class="time">08:47</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="sample-note">Voorbeeld met verzonnen gegevens</span>
+        </div>
       </div>
     </section>
 
-    <!-- STAPPEN -->
-    <section class="section alt">
-      <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow">Zo ben je live</span>
-          <h2>Wij regelen het, jij gaat gewoon door met je werk</h2>
+    <section class="band" id="zo-werkt-het">
+      <div class="wrap">
+        <div class="head">
+          <h2>Op het dak kun je niet opnemen</h2>
+          <p class="intro">En een klant met water in de slaapkamer belt gewoon de volgende dakdekker. Aivy zorgt dat dat niet meer gebeurt.</p>
         </div>
-        <div class="grid-3">
-          <div class="card">
-            <div class="step-num">1</div>
-            <h3>Kennismaking</h3>
-            <p>We bespreken je werk, regio en wat voor jou een goede klant is. Daarop stemmen we de vragen af.</p>
+        <div class="feats">
+          <div class="feat">
+            <svg viewBox="0 0 44 44" fill="none" stroke="#e2512a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7c6 8 10 14 10 19a10 10 0 0 1-20 0c0-5 4-11 10-19z"/><path d="M17 27a5 5 0 0 0 5 5"/></svg>
+            <h3>Spoed gaat voor</h3>
+            <p>Komt er nu water binnen? Aivy herkent het, vraagt naar het adres en de schade en zet het bovenaan met een rood label.</p>
           </div>
-          <div class="card">
-            <div class="step-num">2</div>
-            <h3>Inrichten en testen</h3>
-            <p>Wij zetten Aivy op en jij belt zelf een paar keer proef. Pas als jij tevreden bent, gaan we live.</p>
+          <div class="feat">
+            <svg viewBox="0 0 44 44" fill="none" stroke="#e2512a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6v32M30 6v32M14 13h16M14 22h16M14 31h16"/></svg>
+            <h3>Geen telefoon op de ladder</h3>
+            <p>Je hoeft niet meer naar beneden of je handschoenen uit. Je maakt je werk af en belt terug in je pauze.</p>
           </div>
-          <div class="card">
-            <div class="step-num">3</div>
-            <h3>Doorschakelen</h3>
-            <p>Je houdt je eigen nummer. Oproepen die jij niet aanneemt gaan naar Aivy, en jij krijgt de samenvatting.</p>
+          <div class="feat">
+            <svg viewBox="0 0 44 44" fill="none" stroke="#e2512a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22l14-13 14 13"/><path d="M12 19v17h20V19"/><path d="M19 36v-9h6v9"/></svg>
+            <h3>Minder kilometers voor niets</h3>
+            <p>Je weet vooraf wat voor dak het is, waar het ligt en of de klant al offertes vergelijkt. Zo kies je welke opname het waard is.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PAKKETTEN -->
-    <section class="section" id="pakketten">
-      <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow">Pakketten</span>
+    <section class="band blush">
+      <div class="wrap">
+        <div class="head">
+          <h2>De vragen die jij ook zou stellen</h2>
+          <p class="intro">We stemmen Aivy af op jouw bedrijf: welk werk je doet, je werkgebied en wat voor jou een goede klus is. Dit is de basis.</p>
+        </div>
+        <div class="convo">
+          <div class="transcript">
+            <div class="row ai"><span class="who">Aivy</span><p>Goedemorgen, u spreekt met de digitale assistent van Dakwerken Jansen. Waarmee kan ik u helpen?</p></div>
+            <div class="row"><span class="who">Beller</span><p>Er komt water door het plafond van onze slaapkamer.</p></div>
+            <div class="row ai"><span class="who">Aivy</span><p>Dat is vervelend. Komt er op dit moment nog water binnen?<span class="note">Spoedroute</span></p></div>
+            <div class="row"><span class="who">Beller</span><p>Ja, het druppelt nog. We hebben er een emmer onder gezet.</p></div>
+            <div class="row ai"><span class="who">Aivy</span><p>Goed dat u dat gedaan heeft. Gaat het om een plat dak of een schuin dak? En in welke plaats is het?<span class="note">Type dak en werkgebied</span></p></div>
+            <div class="row"><span class="who">Beller</span><p>Plat dak, boven de uitbouw. In Amersfoort.</p></div>
+            <div class="row ai"><span class="who">Aivy</span><p>Dank u. Ik geef dit met spoed door. Mag ik uw naam, dan wordt u zo snel mogelijk teruggebeld op dit nummer?</p></div>
+          </div>
+          <aside class="result">
+            <div class="card">
+              <h3>In jouw WhatsApp</h3>
+              <dl>
+                <dt>Wat</dt><dd>Lekkage, water komt nu binnen</dd>
+                <dt>Dak</dt><dd>Plat dak, uitbouw</dd>
+                <dt>Plaats</dt><dd>Amersfoort</dd>
+                <dt>Naam</dt><dd>Mevr. De Vries</dd>
+                <dt>Nummer</dt><dd>06 2… (uit het gesprek)</dd>
+              </dl>
+              <div class="verdict"><span>Inschatting</span><span class="pill hot">Spoed</span></div>
+            </div>
+            <p class="caption">Elk gesprek krijgt een label: <span class="pill hot">Spoed</span> <span class="pill warm">Warm</span> <span class="pill cool">Lauw</span> <span class="pill cold">Koud</span></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="rekenen">
+      <div class="wrap">
+        <div class="head">
+          <h2>Wat kost een gemiste oproep jou?</h2>
+          <p class="intro">Vul je eigen inschatting in. De uitkomst is een rekenvoorbeeld, geen belofte.</p>
+        </div>
+        <div class="calc">
+          <div class="inputs">
+            <div class="field">
+              <label for="gemist">Gemiste oproepen <output id="gemist-out" for="gemist"></output></label>
+              <input type="range" id="gemist" min="1" max="40" value="8" />
+            </div>
+            <div class="field">
+              <label for="kans">Deel dat een klus had kunnen worden <output id="kans-out" for="kans"></output></label>
+              <input type="range" id="kans" min="5" max="60" step="5" value="20" />
+            </div>
+            <div class="field" style="margin-bottom:0">
+              <label for="waarde">Gemiddelde opdrachtwaarde <output id="waarde-out" for="waarde"></output></label>
+              <input type="range" id="waarde" min="250" max="15000" step="250" value="2500" />
+            </div>
+          </div>
+          <div class="out">
+            <span class="lbl">Mogelijk gemiste omzet per maand</span>
+            <span class="num" id="calc-num">€0</span>
+            <p>Ter vergelijking: Dak Pro kost €449 per maand.</p>
+            <p class="sum" id="calc-sum"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band sand" id="prijzen">
+      <div class="wrap">
+        <div class="head">
           <h2>Duidelijke prijzen, geen setupkosten</h2>
-          <p class="lead">Kies op basis van het aantal gesprekken dat je per maand verwacht. Inrichting door ons is altijd inbegrepen.</p>
+          <p class="intro">Kies op basis van het aantal gesprekken per maand. Inrichten door ons is altijd inbegrepen.</p>
         </div>
-        <div class="pricing">
-          <div class="card plan">
+        <div class="plans">
+          <div class="plan">
             <h3>Dak Start</h3>
-            <p class="for">Voor kleinere dakdekkersbedrijven die geen telefoontje meer willen missen.</p>
-            <p class="price">€299 <small>/ maand</small></p>
-            <p class="volume">150 gesprekken per maand</p>
-            <ul class="checks">
-              <li>Nederlandstalige AI-assistent</li>
-              <li>Vragen afgestemd op jouw bedrijf</li>
-              <li>Spoedroute voor lekkages</li>
-              <li>Samenvatting na elk gesprek</li>
-              <li>Volledig door ons ingericht</li>
+            <p class="sub">Voor kleinere bedrijven die geen telefoontje meer willen missen.</p>
+            <div class="amt">€299 <small>per maand</small></div>
+            <div class="vol">150 gesprekken per maand</div>
+            <ul>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Nederlandstalige telefoonassistent</li>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Spoedroute voor lekkages</li>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Samenvatting na elk gesprek</li>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Vragen afgestemd op jouw bedrijf</li>
             </ul>
-            <a href="#gratis-test" class="btn btn-ghost">Start met de gratis test</a>
+            <a href="#gratis-test" class="btn line">Begin met de gratis test</a>
           </div>
-          <div class="card plan highlight">
-            <span class="ribbon">Aanbevolen</span>
+          <div class="plan pick">
+            <span class="flag">Aanbevolen</span>
             <h3>Dak Pro</h3>
-            <p class="for">Voor groeiende bedrijven met veel aanvragen per telefoon.</p>
-            <p class="price">€449 <small>/ maand</small></p>
-            <p class="volume">400 gesprekken per maand</p>
-            <ul class="checks">
-              <li>Alles uit Dak Start</li>
-              <li>Ruim volume voor drukke periodes</li>
-              <li>Spoedroute voor lekkages</li>
-              <li>Samenvatting na elk gesprek</li>
-              <li>Volledig door ons ingericht</li>
+            <p class="sub">Voor groeiende bedrijven met veel aanvragen per telefoon.</p>
+            <div class="amt">€449 <small>per maand</small></div>
+            <div class="vol">400 gesprekken per maand</div>
+            <ul>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Alles uit Dak Start</li>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Ruimte voor drukke periodes na storm en regen</li>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Samenvatting na elk gesprek</li>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Vragen afgestemd op jouw bedrijf</li>
             </ul>
-            <a href="#gratis-test" class="btn btn-primary">Start met de gratis test</a>
+            <a href="#gratis-test" class="btn main">Begin met de gratis test</a>
           </div>
-          <div class="card plan">
+          <div class="plan">
             <h3>Dak Elite</h3>
-            <p class="for">Voor grotere bedrijven die hun regio willen claimen.</p>
-            <p class="price">€997 <small>/ maand</small></p>
-            <p class="volume">1.000 gesprekken per maand</p>
-            <ul class="checks">
-              <li>Alles uit Dak Pro</li>
-              <li>Volume voor meerdere teams</li>
-              <li>Optioneel: exclusiviteit in jouw gemeente</li>
-              <li>Samenvatting na elk gesprek</li>
-              <li>Volledig door ons ingericht</li>
+            <p class="sub">Voor grotere bedrijven met meerdere ploegen.</p>
+            <div class="amt">€997 <small>per maand</small></div>
+            <div class="vol">1.000 gesprekken per maand</div>
+            <ul>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Alles uit Dak Pro</li>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Volume voor meerdere ploegen</li>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Optioneel: exclusief in jouw gemeente</li>
+              <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Samenvatting na elk gesprek</li>
             </ul>
-            <a href="#gratis-test" class="btn btn-ghost">Start met de gratis test</a>
+            <a href="#gratis-test" class="btn line">Begin met de gratis test</a>
           </div>
         </div>
-        <div class="price-notes">
-          <span>Geen setupkosten</span>
-          <span>Extra gesprek: €0,80</span>
-          <span>Minimaal 3 maanden, daarna maandelijks opzegbaar</span>
-          <span>Alle prijzen excl. btw</span>
+        <div class="terms">
+          <div><b>€0 setupkosten</b>Inrichten is inbegrepen</div>
+          <div><b>€0,80 per extra gesprek</b>Boven je bundel</div>
+          <div><b>Minimaal 3 maanden</b>Daarna maandelijks opzegbaar</div>
+          <div><b>Excl. btw</b>Maandelijks gefactureerd</div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section alt" id="vragen">
-      <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow">Veelgestelde vragen</span>
+    <section class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>In drie stappen live</h2>
+          <p class="intro">Jij hoeft niets te installeren. Wij doen het werk, jij keurt het goed.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="dot">1</span><h3>Kennismaken</h3><p>We bespreken je werk, je regio en welke klussen je wel en niet wilt. Daar stemmen we de vragen op af.</p></div>
+          <div class="step"><span class="dot">2</span><h3>Inrichten en proefbellen</h3><p>Wij zetten Aivy op en jij belt zelf een paar keer proef, ook met een nep-lekkage. Pas als het goed voelt, gaan we live.</p></div>
+          <div class="step"><span class="dot">3</span><h3>Doorschakelen</h3><p>Je houdt je eigen nummer. Wat jij niet opneemt, gaat naar Aivy. Jij krijgt de samenvattingen in WhatsApp.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band sand" id="vragen">
+      <div class="wrap faq-grid">
+        <div>
           <h2>Vragen van dakdekkers</h2>
+          <p class="intro" style="margin-top:20px">Staat je vraag er niet bij? Vraag de gratis test aan, dan bespreken we het.</p>
         </div>
         <div class="faq">
-          <details>
-            <summary>Wat gebeurt er bij een spoedmelding?</summary>
-            <p>Aivy herkent acute lekkages en schade, vraagt de belangrijkste gegevens uit en markeert de melding als SPOED. Jij ziet die bovenaan en kunt meteen terugbellen.</p>
-          </details>
-          <details>
-            <summary>Houd ik mijn eigen telefoonnummer?</summary>
-            <p>Ja. Je schakelt alleen de oproepen die je niet aanneemt door naar Aivy. Je klanten bellen gewoon het nummer dat ze al kennen.</p>
-          </details>
-          <details>
-            <summary>Weet de beller dat hij met een AI-assistent praat?</summary>
-            <p>Ja. Aivy stelt zich voor als de digitale assistent van jouw bedrijf. Klanten worden snel en vriendelijk geholpen, en weten dat jij terugbelt.</p>
-          </details>
-          <details>
-            <summary>Wat als ik meer gesprekken heb dan in mijn pakket?</summary>
-            <p>Dan blijft Aivy gewoon opnemen. Elk extra gesprek kost €0,80. Merk je dat je structureel meer gesprekken hebt, dan kun je overstappen naar een groter pakket.</p>
-          </details>
-          <details>
-            <summary>Zit ik ergens aan vast?</summary>
-            <p>De minimale looptijd is 3 maanden. Zo heb je genoeg tijd om te zien wat Aivy je oplevert. Daarna is het maandelijks opzegbaar.</p>
-          </details>
-          <details>
-            <summary>Wat betekent exclusiviteit in het Elite-pakket?</summary>
-            <p>Met Dak Elite kun je er optioneel voor kiezen dat wij in jouw gemeente geen andere dakdekker met Aivy bedienen. In de andere pakketten werken we wel met meerdere dakdekkers per regio.</p>
-          </details>
+          <details><summary>Wat gebeurt er bij een spoedmelding?</summary><p>Aivy herkent acute lekkages en schade, vraagt de belangrijkste gegevens uit en markeert de melding als spoed. Jij ziet die bovenaan en kunt meteen terugbellen.</p></details>
+          <details><summary>Houd ik mijn eigen telefoonnummer?</summary><p>Ja. Je schakelt alleen de oproepen die je niet aanneemt door naar Aivy. Klanten bellen gewoon het nummer dat ze al kennen.</p></details>
+          <details><summary>Weten bellers dat ze met een AI praten?</summary><p>Ja. Aivy stelt zich voor als de digitale assistent van jouw bedrijf. Klanten worden snel en vriendelijk geholpen en weten dat jij terugbelt.</p></details>
+          <details><summary>Wat als ik meer gesprekken heb dan in mijn pakket?</summary><p>Dan blijft Aivy gewoon opnemen. Elk extra gesprek kost €0,80. Heb je structureel meer gesprekken, dan stap je over naar een groter pakket.</p></details>
+          <details><summary>Zit ik ergens aan vast?</summary><p>De minimale looptijd is 3 maanden, zodat je goed kunt zien wat Aivy oplevert. Daarna is het maandelijks opzegbaar.</p></details>
+          <details><summary>Wat betekent exclusief in mijn gemeente?</summary><p>Met Dak Elite kun je ervoor kiezen dat wij in jouw gemeente geen andere dakdekker met Aivy bedienen. In Dak Start en Dak Pro werken we met meerdere dakdekkers per regio.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section" id="gratis-test">
-      <div class="container">
-        <div class="cta-box">
-          <div>
-            <span class="eyebrow" style="color:#b9a9ff">Gratis en vrijblijvend</span>
-            <h2>Hoeveel lekkages en offertes mis je nu?</h2>
-            <p>Met de gratis gemiste-oproepentest zie je hoeveel telefoontjes er blijven liggen terwijl jij op het dak staat. Daarna weet je of Aivy zich voor jou terugverdient.</p>
-            <ul class="checks">
-              <li>Geen kosten, geen verplichtingen</li>
-              <li>Inzicht in je gemiste oproepen</li>
-              <li>Eerlijk advies over welk pakket past, of dat het niet past</li>
-            </ul>
-          </div>
-          <form class="lead-form">
-            <input type="hidden" name="branche" value="Dakdekker" />
-            <label for="naam">Naam</label>
-            <input id="naam" name="naam" required autocomplete="name" />
-            <label for="bedrijf">Bedrijfsnaam</label>
-            <input id="bedrijf" name="bedrijf" required autocomplete="organization" />
-            <label for="medewerkers">Aantal medewerkers</label>
-            <select id="medewerkers" name="medewerkers">
-              <option value="">Maak een keuze</option>
-              <option>1</option>
-              <option>2 tot 5</option>
-              <option>6 tot 20</option>
-              <option>Meer dan 20</option>
-            </select>
-            <label for="telefoon">Telefoonnummer</label>
-            <input id="telefoon" name="telefoon" type="tel" required autocomplete="tel" />
-            <label for="email">E-mailadres</label>
-            <input id="email" name="email" type="email" required autocomplete="email" />
-            <button type="submit" class="btn btn-primary">Vraag de gratis test aan</button>
-            <p class="form-msg" role="status"></p>
-            <p class="form-note">We gebruiken je gegevens alleen om contact met je op te nemen over de test.</p>
-          </form>
+    <section class="band night" id="gratis-test">
+      <div class="wrap cta">
+        <div>
+          <h2>Hoeveel lekkages en offertes mis je nu?</h2>
+          <p class="intro" style="color:#d9ccc6;margin-top:20px">Met de gratis gemiste-oproepentest zie je hoeveel telefoontjes er blijven liggen terwijl jij op het dak staat. Daarna weet je of Aivy zich voor jou terugverdient.</p>
+          <ul>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Geen kosten en geen verplichtingen</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Inzicht in je gemiste oproepen</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Eerlijk advies over welk pakket past, of dat het niet past</li>
+          </ul>
         </div>
+        <form class="lead">
+          <h3>Vraag de gratis test aan</h3>
+          <input type="hidden" name="branche" value="Dakdekker" />
+          <div class="two">
+            <div><label for="naam">Naam</label><input id="naam" name="naam" required autocomplete="name" /></div>
+            <div><label for="bedrijf">Bedrijf</label><input id="bedrijf" name="bedrijf" required autocomplete="organization" /></div>
+          </div>
+          <label for="medewerkers">Aantal medewerkers</label>
+          <select id="medewerkers" name="medewerkers">
+            <option value="">Maak een keuze</option>
+            <option>Alleen ikzelf</option><option>2 tot 5</option><option>6 tot 20</option><option>Meer dan 20</option>
+          </select>
+          <div class="two">
+            <div><label for="telefoon">Telefoon</label><input id="telefoon" name="telefoon" type="tel" required autocomplete="tel" /></div>
+            <div><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email" /></div>
+          </div>
+          <button type="submit" class="btn main">Vraag de gratis test aan</button>
+          <p class="form-msg" role="status"></p>
+          <p class="fine">We gebruiken je gegevens alleen om contact met je op te nemen over de test.</p>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <a href="/" class="logo" style="margin-bottom:10px"><span class="logo-mark">A</span>Aivy</a>
-        <p>AI-telefoonassistent voor drukke ondernemers.</p>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a href="/" class="logo light"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#e2512a"/><g fill="#fff"><rect x="7" y="17" width="3.6" height="6" rx="1.8"/><rect x="12.6" y="13" width="3.6" height="14" rx="1.8"/><rect x="18.2" y="9" width="3.6" height="22" rx="1.8"/><rect x="23.8" y="13" width="3.6" height="14" rx="1.8"/><rect x="29.4" y="16" width="3.6" height="8" rx="1.8"/></g></svg><b>aivy</b></a>
+          <p class="tag">De telefoonassistent die opneemt als jij het druk hebt.</p>
+        </div>
+        <div><h4>Aivy</h4><ul><li><a href="/#zo-werkt-het">Zo werkt het</a></li><li><a href="/#branches">Branches</a></li><li><a href="/#vragen">Vragen</a></li></ul></div>
+        <div><h4>Branches</h4><ul><li><a href="/dakdekkers/">Dakdekkers</a></li><li><a href="/#branches">Installateurs</a></li><li><a href="/#branches">Badkamer en verbouw</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="#gratis-test">Gratis test aanvragen</a></li><li data-contact="email"></li><li data-contact="telefoon"></li><li data-contact="kvk"></li></ul></div>
       </div>
-      <div>
-        <p><strong>Contact</strong><br />
-          <a href="mailto:[E-MAILADRES]">[E-MAILADRES]</a><br />
-          <a href="tel:[TELEFOONNUMMER]">[TELEFOONNUMMER]</a><br />
-          KvK: [KVK-NUMMER]</p>
-      </div>
-      <div class="footer-links">
-        <a href="/">Home</a>
-        <a href="#pakketten">Pakketten</a>
-        <a href="[PRIVACYVERKLARING-URL]">Privacyverklaring</a>
-      </div>
+      <div class="base"><span>© 2026 Aivy AI</span><span data-contact="privacy"></span></div>
     </div>
-    <div class="container" style="margin-top:24px">© 2026 Aivy AI</div>
   </footer>
-
   <script src="/main.js"></script>
 </body>
 </html>

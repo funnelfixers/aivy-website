@@ -3,293 +3,388 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aivy AI | Jouw telefoon altijd opgenomen, alleen de goede leads op je bord</title>
-  <meta name="description" content="Aivy is een Nederlandstalige AI-telefoonassistent die opneemt als jij het druk hebt, de juiste vragen stelt en je een samenvatting stuurt. Jij belt alleen de kansrijke leads terug." />
+  <title>Aivy | De telefoon gaat, jij werkt door</title>
+  <meta name="description" content="Aivy neemt de telefoon op als jij het druk hebt, stelt in natuurlijk Nederlands de juiste vragen en stuurt je een samenvatting via WhatsApp. Jij belt alleen terug wie kansrijk is." />
+  <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%235b3df5'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>A</text></svg>" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav">
-      <a href="/" class="logo"><span class="logo-mark">A</span>Aivy</a>
-      <button class="menu-toggle" aria-label="Menu openen">☰</button>
-      <nav class="nav-links">
-        <a href="#hoe-het-werkt">Hoe het werkt</a>
-        <a href="#voor-wie">Voor wie</a>
-        <a href="/dakdekkers/">Dakdekkers</a>
+  <header class="top">
+    <div class="wrap nav">
+      <a href="/" class="logo" aria-label="Aivy, naar de homepage">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#e2512a"/><g fill="#fff"><rect x="7" y="17" width="3.6" height="6" rx="1.8"/><rect x="12.6" y="13" width="3.6" height="14" rx="1.8"/><rect x="18.2" y="9" width="3.6" height="22" rx="1.8"/><rect x="23.8" y="13" width="3.6" height="14" rx="1.8"/><rect x="29.4" y="16" width="3.6" height="8" rx="1.8"/></g></svg>
+        <b>aivy</b>
+      </a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="menu">
+        <a href="#zo-werkt-het">Zo werkt het</a>
+        <a href="#branches">Branches</a>
+        <a href="/dakdekkers/">Voor dakdekkers</a>
+        <a href="/dakdekkers/#prijzen">Prijzen</a>
         <a href="#vragen">Vragen</a>
-        <a href="#gratis-test" class="btn btn-primary btn-sm">Gratis test</a>
+        <a href="#gratis-test" class="btn main small">Gratis test aanvragen</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero">
-      <div class="container hero-grid">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="kicker"><i></i>Telefoonassistent voor drukke vakmensen</span>
+          <h1>De telefoon gaat. Jij werkt door.</h1>
+          <p class="intro">Aivy neemt op als jij het druk hebt, stelt de vragen die jij ook zou stellen en stuurt je direct daarna een samenvatting via WhatsApp. Jij belt alleen terug wie echt iets oplevert.</p>
+          <div class="btns">
+            <a href="#gratis-test" class="btn main">Vraag de gratis gemiste-oproepentest aan</a>
+            <a href="#zo-werkt-het" class="btn line">Lees een gesprek mee</a>
+          </div>
+          <ul class="assure">
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Je houdt je eigen nummer</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Geen setupkosten</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Wij richten alles in</li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <svg class="pattern" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="#fff" stroke-width="2">
+              <circle cx="300" cy="400" r="120"/><circle cx="300" cy="400" r="200"/><circle cx="300" cy="400" r="280"/><circle cx="300" cy="400" r="360"/><circle cx="300" cy="400" r="440"/><circle cx="300" cy="400" r="520"/>
+            </g>
+          </svg>
+          <div class="phone" role="img" aria-label="Voorbeeld: Aivy neemt een gesprek aan en stuurt een samenvatting via WhatsApp">
+            <div class="screen">
+              <div class="status"><span>14:32</span><span class="island"></span><span class="icons"><svg width="16" height="11" viewBox="0 0 16 11"><rect x="0" y="7" width="3" height="4" rx="1" fill="#1b1411"/><rect x="4.3" y="5" width="3" height="6" rx="1" fill="#1b1411"/><rect x="8.6" y="2.5" width="3" height="8.5" rx="1" fill="#1b1411"/><rect x="12.9" y="0" width="3" height="11" rx="1" fill="#1b1411"/></svg><svg width="24" height="11" viewBox="0 0 24 11"><rect x=".5" y=".5" width="20" height="10" rx="3" fill="none" stroke="#1b1411"/><rect x="2" y="2" width="14" height="7" rx="1.5" fill="#1b1411"/><rect x="21.5" y="3.5" width="2" height="4" rx="1" fill="#1b1411"/></svg></span></div>
+              <div class="app-bar">
+                <span class="av"><svg viewBox="0 0 40 40"><g fill="#fff"><rect x="7" y="17" width="3.6" height="6" rx="1.8"/><rect x="12.6" y="13" width="3.6" height="14" rx="1.8"/><rect x="18.2" y="9" width="3.6" height="22" rx="1.8"/><rect x="23.8" y="13" width="3.6" height="14" rx="1.8"/><rect x="29.4" y="16" width="3.6" height="8" rx="1.8"/></g></svg></span>
+                <div><b>Aivy</b><small>jouw telefoonassistent</small></div>
+              </div>
+              <div class="chat">
+                <span class="day">Vandaag</span>
+                <div class="callcard">
+                  <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+                  <div><small>Nu in gesprek</small><b>06 4… · Utrecht</b></div>
+                </div>
+                <div class="msg">
+                  <div class="t"><b>Cv-ketel storing</b><span class="pill hot">Vandaag bellen</span></div>
+                  <ul>
+                    <li>Geen warm water sinds gisteren</li>
+                    <li>Utrecht-Oost, ketel ca. 12 jaar oud</li>
+                    <li>Thuis tot 17:00</li>
+                  </ul>
+                  <span class="time">14:21</span>
+                </div>
+                <div class="msg">
+                  <div class="t"><b>Offerte warmtepomp</b><span class="pill warm">Warm</span></div>
+                  <ul>
+                    <li>Hybride, tussenwoning 1998</li>
+                    <li>Wil starten in het voorjaar</li>
+                  </ul>
+                  <span class="time">13:47</span>
+                </div>
+                <div class="msg">
+                  <div class="t"><b>Prijsvraag kraan</b><span class="pill cold">Koud</span></div>
+                  <ul>
+                    <li>Wil alleen een prijs per uur</li>
+                  </ul>
+                  <span class="time">12:05</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="sample-note">Voorbeeld met verzonnen gegevens</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="trades">
+      <div class="wrap">
+        <span>Gemaakt voor bedrijven die aan het werk zijn als de telefoon gaat:</span>
+        <b>Dakdekkers</b><b>Installateurs</b><b>Badkamerspecialisten</b><b>Schilders</b><b>Hoveniers</b><b>Aannemers</b>
+      </div>
+    </div>
+
+    <section class="band" id="zo-werkt-het">
+      <div class="wrap">
+        <div class="head">
+          <h2>Zo klinkt een gesprek met Aivy</h2>
+          <p class="intro">Aivy stelt zich netjes voor, luistert, vraagt door waar het nodig is en rondt af met een duidelijke afspraak: jij belt terug. Een voorbeeld voor een installatiebedrijf.</p>
+        </div>
+        <div class="convo">
+          <div class="transcript">
+            <div class="row ai"><span class="who">Aivy</span><p>Goedemiddag, u spreekt met de digitale assistent van Bakker Installatietechniek. Waarmee kan ik u helpen?</p></div>
+            <div class="row"><span class="who">Beller</span><p>Ja hallo, mijn cv-ketel doet het niet meer. Ik heb sinds gisteren geen warm water.</p></div>
+            <div class="row ai"><span class="who">Aivy</span><p>Vervelend, dat wil je snel opgelost hebben. Ziet u een foutcode op het display van de ketel?<span class="note">Vraagt door op het probleem</span></p></div>
+            <div class="row"><span class="who">Beller</span><p>Er staat F28, geloof ik.</p></div>
+            <div class="row ai"><span class="who">Aivy</span><p>Dank u. In welke plaats woont u, en hoe oud is de ketel ongeveer?<span class="note">Checkt werkgebied</span></p></div>
+            <div class="row"><span class="who">Beller</span><p>Utrecht. Hij is een jaar of twaalf.</p></div>
+            <div class="row ai"><span class="who">Aivy</span><p>Helder. Ik zet dit als spoed door naar de monteur. Wanneer bent u vandaag bereikbaar?<span class="note">Herkent spoed</span></p></div>
+            <div class="row"><span class="who">Beller</span><p>Tot vijf uur ben ik thuis.</p></div>
+            <div class="row ai"><span class="who">Aivy</span><p>Dan wordt u vóór vijf uur teruggebeld op dit nummer. Fijne middag verder.</p></div>
+          </div>
+          <aside class="result">
+            <div class="card">
+              <h3>Wat de ondernemer ontvangt</h3>
+              <dl>
+                <dt>Vraag</dt><dd>Cv-storing, foutcode F28, geen warm water</dd>
+                <dt>Plaats</dt><dd>Utrecht</dd>
+                <dt>Details</dt><dd>Ketel ca. 12 jaar oud</dd>
+                <dt>Bereikbaar</dt><dd>Vandaag tot 17:00</dd>
+                <dt>Nummer</dt><dd>06 4… (uit het gesprek)</dd>
+              </dl>
+              <div class="verdict"><span>Inschatting</span><span class="pill hot">Spoed, vandaag bellen</span></div>
+            </div>
+            <p class="caption">Elk gesprek krijgt een label: spoed, warm, lauw of koud. Zo zie je in één blik wie je eerst belt.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="band sand">
+      <div class="wrap">
+        <div class="head">
+          <h2>Alles wat een goede telefonist doet, zonder salaris</h2>
+          <p class="intro">Aivy vervangt jou niet. Het zorgt dat geen aanvraag verloren gaat en dat jij je tijd steekt in klanten die het waard zijn.</p>
+        </div>
+        <div class="feats">
+          <div class="feat">
+            <svg viewBox="0 0 44 44" fill="none" stroke="#e2512a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h-4a3 3 0 0 0-3 3c0 14 12 26 26 26a3 3 0 0 0 3-3v-4l-7-3-3 3c-4-2-8-6-10-10l3-3-3-7z"/><path d="M27 8h9v9M36 8l-10 10"/></svg>
+            <h3>Neemt altijd op</h3>
+            <p>Tijdens het werk, in de avond en in het weekend. Ook als er twee mensen tegelijk bellen.</p>
+          </div>
+          <div class="feat">
+            <svg viewBox="0 0 44 44" fill="none" stroke="#e2512a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 6l17 30H5z"/><path d="M22 17v9M22 31v.5"/></svg>
+            <h3>Herkent spoed</h3>
+            <p>Lekkage, storing of schade? Aivy vraagt de juiste dingen uit en zet het bovenaan je lijst.</p>
+          </div>
+          <div class="feat">
+            <svg viewBox="0 0 44 44" fill="none" stroke="#e2512a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h28v19H20l-8 7v-7H8z"/><path d="M14 17h16M14 23h10"/></svg>
+            <h3>Samenvatting via WhatsApp</h3>
+            <p>Direct na het gesprek: wie belde, wat er speelt, waar en hoe dringend. Of per e-mail, als je dat liever hebt.</p>
+          </div>
+          <div class="feat">
+            <svg viewBox="0 0 44 44" fill="none" stroke="#e2512a" stroke-width="2.4" stroke-linecap="round"><path d="M8 19v6M14 14v16M20 9v26M26 14v16M32 17v10M38 20v4"/></svg>
+            <h3>Klinkt als een mens</h3>
+            <p>Een rustige, natuurlijke Nederlandse stem. Aivy zegt eerlijk dat het een digitale assistent is.</p>
+          </div>
+          <div class="feat">
+            <svg viewBox="0 0 44 44" fill="none" stroke="#e2512a" stroke-width="2.4" stroke-linecap="round"><path d="M8 13h18M32 13h4M8 22h6M20 22h16M8 31h20M34 31h2"/><circle cx="29" cy="13" r="3"/><circle cx="17" cy="22" r="3"/><circle cx="31" cy="31" r="3"/></svg>
+            <h3>Jouw vragen, jouw regels</h3>
+            <p>Werkgebied, soort klussen, minimale opdracht. Aivy vraagt wat jij wilt weten voordat je terugbelt.</p>
+          </div>
+          <div class="feat">
+            <svg viewBox="0 0 44 44" fill="none" stroke="#e2512a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M26 10a8 8 0 0 0-9 11L7 31l5 5 10-10a8 8 0 0 0 11-9l-5 5-5-1-1-5z"/></svg>
+            <h3>Wij richten het in</h3>
+            <p>Geen app om te leren, geen systeem om te bouwen. Wij zetten het op en passen het aan als jouw bedrijf verandert.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band blush" id="branches">
+      <div class="wrap">
+        <div class="head">
+          <h2>Per branche de juiste vragen</h2>
+          <p class="intro">Een dakdekker wil iets anders weten dan een hovenier. Daarom stemmen we Aivy af op jouw vak. Voor dakdekkers is er een kant-en-klaar pakket.</p>
+        </div>
+        <div class="tabs">
+          <div class="tablist" role="tablist" aria-label="Branches">
+            <button class="tab" role="tab" id="t-dak" aria-controls="p-dak" aria-selected="true">Dakdekkers <span class="lbl">Pakket</span></button>
+            <button class="tab" role="tab" id="t-inst" aria-controls="p-inst" aria-selected="false">Installateurs</button>
+            <button class="tab" role="tab" id="t-bad" aria-controls="p-bad" aria-selected="false">Badkamer en verbouw</button>
+            <button class="tab" role="tab" id="t-schil" aria-controls="p-schil" aria-selected="false">Schilders</button>
+            <button class="tab" role="tab" id="t-hov" aria-controls="p-hov" aria-selected="false">Hoveniers</button>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-dak" aria-labelledby="t-dak">
+            <div>
+              <h3>Jij staat op het dak, Aivy neemt op</h3>
+              <p>Lekkages wachten niet tot jij 's avonds terugbelt. Aivy herkent spoed, scheidt het van offerteaanvragen en geeft je het adres, het type dak en de urgentie.</p>
+              <a href="/dakdekkers/" class="btn main">Bekijk Aivy voor dakdekkers</a>
+            </div>
+            <div>
+              <p class="qs-title">Aivy vraagt bijvoorbeeld</p>
+              <ol class="qs">
+                <li>Gaat het om een lekkage, renovatie, onderhoud of dakgoot?</li>
+                <li>Plat dak of schuin dak?</li>
+                <li>Komt er nu water binnen?</li>
+                <li>In welke plaats is het?</li>
+                <li>Wanneer moet het klaar zijn?</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-inst" aria-labelledby="t-inst" hidden>
+            <div>
+              <h3>Storingen eerst, offertes daarna</h3>
+              <p>Een kapotte ketel in januari is iets anders dan een vraag over zonnepanelen. Aivy maakt dat onderscheid en zet storingen bovenaan.</p>
+              <a href="#gratis-test" class="btn main">Vraag de gratis test aan</a>
+            </div>
+            <div>
+              <p class="qs-title">Aivy vraagt bijvoorbeeld</p>
+              <ol class="qs">
+                <li>Storing, onderhoud of nieuwe installatie?</li>
+                <li>Welk toestel en welke foutcode?</li>
+                <li>Is er nog warm water of verwarming?</li>
+                <li>In welke plaats?</li>
+                <li>Wanneer is de klant bereikbaar?</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-bad" aria-labelledby="t-bad" hidden>
+            <div>
+              <h3>Weet welke offerte de moeite waard is</h3>
+              <p>Een complete badkamer of alleen een nieuwe kraan? Aivy vraagt naar het project, de planning en het budget, zodat jij niet voor niets langsrijdt.</p>
+              <a href="#gratis-test" class="btn main">Vraag de gratis test aan</a>
+            </div>
+            <div>
+              <p class="qs-title">Aivy vraagt bijvoorbeeld</p>
+              <ol class="qs">
+                <li>Wat moet er gebeuren?</li>
+                <li>Hoe groot is de ruimte ongeveer?</li>
+                <li>Wanneer wil de klant beginnen?</li>
+                <li>Is er al een budget in gedachten?</li>
+                <li>In welke plaats?</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-schil" aria-labelledby="t-schil" hidden>
+            <div>
+              <h3>Binnen, buiten, groot of klein</h3>
+              <p>Aivy vraagt waar het werk is, hoe groot en wanneer. Zo plan je je opnames slim en weet je vooraf of het in je agenda past.</p>
+              <a href="#gratis-test" class="btn main">Vraag de gratis test aan</a>
+            </div>
+            <div>
+              <p class="qs-title">Aivy vraagt bijvoorbeeld</p>
+              <ol class="qs">
+                <li>Binnen- of buitenschilderwerk?</li>
+                <li>Wat voor woning of pand?</li>
+                <li>Om hoeveel ramen of wanden gaat het?</li>
+                <li>In welke periode?</li>
+                <li>In welke plaats?</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-hov" aria-labelledby="t-hov" hidden>
+            <div>
+              <h3>Aanleg en onderhoud, gescheiden</h3>
+              <p>Een nieuwe tuin is een ander gesprek dan maandelijks onderhoud. Aivy vraagt door en jij ziet meteen wat voor klus het is.</p>
+              <a href="#gratis-test" class="btn main">Vraag de gratis test aan</a>
+            </div>
+            <div>
+              <p class="qs-title">Aivy vraagt bijvoorbeeld</p>
+              <ol class="qs">
+                <li>Aanleg, renovatie of onderhoud?</li>
+                <li>Hoe groot is de tuin ongeveer?</li>
+                <li>Eenmalig of terugkerend?</li>
+                <li>Wanneer moet het klaar zijn?</li>
+                <li>In welke plaats?</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>In drie stappen live</h2>
+          <p class="intro">Jij hoeft niets te bouwen of te installeren. Wij doen het werk, jij keurt het goed.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="dot">1</span><h3>Kennismaken</h3><p>We bespreken je werk, je regio en wat voor jou een goede klant is. Daar stemmen we de vragen op af.</p></div>
+          <div class="step"><span class="dot">2</span><h3>Inrichten en proefbellen</h3><p>Wij zetten Aivy op en jij belt zelf een paar keer proef. Pas als het goed voelt, gaan we live.</p></div>
+          <div class="step"><span class="dot">3</span><h3>Doorschakelen</h3><p>Je houdt je eigen nummer. Wat jij niet opneemt, gaat naar Aivy. Jij krijgt de samenvattingen.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band night">
+      <div class="wrap">
+        <div class="head">
+          <h2 style="color:#fff">Wat je van ons kunt verwachten</h2>
+          <p class="intro" style="color:#d9ccc6">Eerlijke afspraken, geen kleine lettertjes.</p>
+        </div>
+        <div class="promises">
+          <div class="promise"><div class="big">€0</div><h3>Setupkosten</h3><p>Inrichten is inbegrepen. Je betaalt alleen het maandbedrag.</p></div>
+          <div class="promise"><div class="big">3 mnd</div><h3>Minimale looptijd</h3><p>Genoeg om te zien wat het oplevert. Daarna maandelijks opzegbaar.</p></div>
+          <div class="promise"><div class="big">24/7</div><h3>Bereikbaar</h3><p>Aivy kan dag en nacht opnemen. Jij bepaalt wanneer het bijspringt.</p></div>
+          <div class="promise"><div class="big">NL</div><h3>Nederlandstalig</h3><p>Gebouwd voor Nederlandse bellers, met een natuurlijke Nederlandse stem.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band sand" id="vragen">
+      <div class="wrap faq-grid">
         <div>
-          <span class="eyebrow">AI-telefoonassistent voor drukke ondernemers</span>
-          <h1>Jouw telefoon altijd opgenomen. <span>Alleen de goede leads</span> op je bord.</h1>
-          <p class="lead">Aivy neemt de telefoon op als jij het druk hebt, stelt in goed Nederlands de juiste vragen en stuurt je meteen een samenvatting. Jij belt alleen nog terug wie echt kansrijk is.</p>
-          <div class="btn-row">
-            <a href="#gratis-test" class="btn btn-primary">Vraag de gratis gemiste-oproepentest aan</a>
-            <a href="#hoe-het-werkt" class="btn btn-ghost">Zo werkt het</a>
-          </div>
-          <p class="hero-note">Wij richten alles voor je in. Je hoeft zelf niets te bouwen of te leren.</p>
-        </div>
-
-        <div class="mock" aria-label="Voorbeeld van een gesprek en samenvatting">
-          <div class="mock-label"><span>Voorbeeldgesprek</span><span>📞 binnenkomend</span></div>
-          <div class="bubble ai">Goedemiddag, u spreekt met de digitale assistent van Bakker Installatietechniek. Waarmee kan ik u helpen?</div>
-          <div class="bubble caller">Mijn cv-ketel geeft al twee dagen een storing.</div>
-          <div class="bubble ai">Vervelend. Mag ik vragen in welke plaats u woont en of u nu helemaal geen warm water heeft?</div>
-          <div class="wa">
-            <strong>💬 Samenvatting voor de ondernemer</strong>
-            <ul>
-              <li>Cv-storing, geen warm water</li>
-              <li>Utrecht, wil deze week geholpen worden</li>
-              <li>Terugbellen op 06-…</li>
-            </ul>
-            <p style="margin:10px 0 0"><span class="tag hot">Hoge prioriteit</span></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROBLEEM -->
-    <section class="section alt">
-      <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow">Herkenbaar?</span>
-          <h2>Elke gemiste oproep kan een gemiste klant zijn</h2>
-          <p class="lead">Je bent aan het werk, bij een klant of gewoon even vrij. Ondertussen gaat de telefoon. En wie geen gehoor krijgt, belt vaak gewoon de volgende in de lijst.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <div class="icon">📵</div>
-            <h3>Gemiste oproepen</h3>
-            <p>Je kunt niet opnemen terwijl je aan het werk bent. Terugbellen lukt pas 's avonds, en dan heeft de klant vaak al iemand anders.</p>
-          </div>
-          <div class="card">
-            <div class="icon">⏱️</div>
-            <h3>Steeds onderbroken</h3>
-            <p>Elk telefoontje haalt je uit je werk. Dat kost focus, tijd en eerlijk gezegd ook werkplezier.</p>
-          </div>
-          <div class="card">
-            <div class="icon">🎯</div>
-            <h3>Tijd naar de verkeerde aanvragen</h3>
-            <p>Prijsvragers, klussen buiten je regio of werk dat je niet doet. Je merkt het pas als je al een half uur kwijt bent.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- HOE HET WERKT -->
-    <section class="section" id="hoe-het-werkt">
-      <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow">Hoe het werkt</span>
-          <h2>Drie stappen, en wij doen het werk</h2>
-          <p class="lead">Je houdt gewoon je eigen telefoonnummer. Aivy springt bij als jij niet kunt opnemen.</p>
-        </div>
-        <div class="grid-3">
-          <div class="card">
-            <div class="step-num">1</div>
-            <h3>Wij richten Aivy voor je in</h3>
-            <p>We stemmen de vragen af op jouw bedrijf: welk werk je doet, in welke regio en wat voor jou een goede klant is.</p>
-          </div>
-          <div class="card">
-            <div class="step-num">2</div>
-            <h3>Aivy neemt op</h3>
-            <p>Kun je niet opnemen? Dan neemt Aivy het gesprek aan, vriendelijk en in goed Nederlands, en stelt de kwalificatievragen.</p>
-          </div>
-          <div class="card">
-            <div class="step-num">3</div>
-            <h3>Jij krijgt een samenvatting</h3>
-            <p>Direct na het gesprek ontvang je de belangrijkste info, bijvoorbeeld via WhatsApp, met een inschatting hoe kansrijk de lead is.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- VOORDELEN -->
-    <section class="section alt">
-      <div class="container split">
-        <div>
-          <span class="eyebrow">Wat het je oplevert</span>
-          <h2>Meer tijd voor je vak, meer omzet uit je telefoon</h2>
-          <p class="lead">Aivy is geen callcenter en geen ingewikkeld systeem. Het is een assistent die zorgt dat jij je tijd besteedt aan de klanten die het waard zijn.</p>
-        </div>
-        <ul class="checks">
-          <li><strong>Geen gemiste kansen meer.</strong> Ook tijdens het werk, in de avond of in het weekend wordt de telefoon opgenomen.</li>
-          <li><strong>Alleen terugbellen wie kansrijk is.</strong> Je ziet in één oogopslag wat de beller wil, waar, en hoe dringend.</li>
-          <li><strong>Minder onderbrekingen.</strong> Je maakt je werk af en belt terug wanneer het jou uitkomt.</li>
-          <li><strong>Beter voorbereid bellen.</strong> Je weet al waar het over gaat voordat je de klant spreekt.</li>
-          <li><strong>Volledig voor je ingericht.</strong> Wij zetten het op en passen het aan als jouw bedrijf verandert.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- VOOR WIE -->
-    <section class="section" id="voor-wie">
-      <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow">Voor wie</span>
-          <h2>Voor bedrijven die het te druk hebben om op te nemen</h2>
-          <p class="lead">Aivy werkt voor elke ondernemer die veel aanvragen per telefoon krijgt. Per branche stemmen we de vragen af op het soort werk.</p>
-        </div>
-        <div class="grid-3">
-          <a href="/dakdekkers/" class="card branch featured">
-            <div>
-              <span class="badge">Kant-en-klaar pakket</span>
-              <h3>🏠 Dakdekkers</h3>
-              <p>Lekkages, dakrenovatie, onderhoud en dakgoten. Met een aparte route voor spoedmeldingen.</p>
-            </div>
-            <span class="more">Bekijk de dakdekkerpakketten →</span>
-          </a>
-          <a href="#gratis-test" class="card branch">
-            <div>
-              <span class="badge muted">Op aanvraag</span>
-              <h3>🔧 Installateurs</h3>
-              <p>Cv-storingen, warmtepompen, loodgieterswerk. Aivy scheidt storingen van offerteaanvragen.</p>
-            </div>
-            <span class="more">Neem contact op →</span>
-          </a>
-          <a href="#gratis-test" class="card branch">
-            <div>
-              <span class="badge muted">Op aanvraag</span>
-              <h3>🛁 Badkamer &amp; verbouw</h3>
-              <p>Aivy vraagt naar het soort project, de planning en het budget, zodat jij weet welke offerte de moeite waard is.</p>
-            </div>
-            <span class="more">Neem contact op →</span>
-          </a>
-          <a href="#gratis-test" class="card branch">
-            <div>
-              <span class="badge muted">Op aanvraag</span>
-              <h3>🎨 Schilders &amp; afwerking</h3>
-              <p>Binnen of buiten, oppervlak, gewenste periode. De belangrijkste vragen zijn al gesteld als je terugbelt.</p>
-            </div>
-            <span class="more">Neem contact op →</span>
-          </a>
-          <a href="#gratis-test" class="card branch">
-            <div>
-              <span class="badge muted">Op aanvraag</span>
-              <h3>🌳 Hoveniers</h3>
-              <p>Aanleg of onderhoud, grootte van de tuin en regio. Zo plan je je bezoeken slimmer.</p>
-            </div>
-            <span class="more">Neem contact op →</span>
-          </a>
-          <a href="#gratis-test" class="card branch">
-            <div>
-              <span class="badge muted">Op aanvraag</span>
-              <h3>💼 Jouw branche</h3>
-              <p>Krijg je veel telefonische aanvragen? Dan kijken we graag samen hoe Aivy voor jou kan werken.</p>
-            </div>
-            <span class="more">Neem contact op →</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="section alt" id="vragen">
-      <div class="container">
-        <div class="section-head center">
-          <span class="eyebrow">Veelgestelde vragen</span>
-          <h2>Goed om te weten</h2>
+          <h2>Veelgestelde vragen</h2>
+          <p class="intro" style="margin-top:20px">Staat je vraag er niet bij? Vraag de gratis test aan, dan bespreken we het.</p>
         </div>
         <div class="faq">
-          <details>
-            <summary>Moet ik een nieuw telefoonnummer nemen?</summary>
-            <p>Nee. Je houdt je eigen nummer. Je stelt in dat gesprekken die je niet aanneemt worden doorgeschakeld naar Aivy. Wij helpen je daarbij.</p>
-          </details>
-          <details>
-            <summary>Weet de beller dat hij met een AI-assistent praat?</summary>
-            <p>Ja. Aivy stelt zich voor als de digitale assistent van jouw bedrijf. Dat is eerlijk naar je klanten, en ze worden gewoon goed geholpen.</p>
-          </details>
-          <details>
-            <summary>Hoe krijg ik de informatie van het gesprek?</summary>
-            <p>Na elk gesprek krijg je een korte samenvatting met de gegevens van de beller, wat hij nodig heeft en hoe kansrijk de aanvraag is. Bijvoorbeeld via WhatsApp of e-mail.</p>
-          </details>
-          <details>
-            <summary>Moet ik zelf iets instellen of bouwen?</summary>
-            <p>Nee. Wij richten Aivy volledig voor je in en stemmen de vragen af op jouw bedrijf. Wil je later iets aanpassen, dan regelen wij dat.</p>
-          </details>
-          <details>
-            <summary>Wat kost het?</summary>
-            <p>Dat hangt af van je branche en hoeveel gesprekken je verwacht. Voor dakdekkers hebben we vaste pakketten, <a href="/dakdekkers/#pakketten">bekijk ze hier</a>. Voor andere branches maken we graag een voorstel.</p>
-          </details>
-          <details>
-            <summary>Wat is de gratis gemiste-oproepentest?</summary>
-            <p>We brengen samen met jou in kaart hoeveel telefoontjes je nu mist en wat dat je mogelijk kost. Vrijblijvend, zodat je zelf kunt beoordelen of Aivy iets voor je is.</p>
-          </details>
+          <details><summary>Moet ik een nieuw telefoonnummer nemen?</summary><p>Nee. Je houdt je eigen nummer. Je stelt in dat gesprekken die je niet aanneemt worden doorgeschakeld naar Aivy. Wij helpen je daarbij.</p></details>
+          <details><summary>Weten bellers dat ze met een AI praten?</summary><p>Ja. Aivy stelt zich voor als de digitale assistent van jouw bedrijf. Dat is eerlijk naar je klanten, en ze worden gewoon goed geholpen.</p></details>
+          <details><summary>Hoe krijg ik de informatie uit het gesprek?</summary><p>Na elk gesprek krijg je een korte samenvatting met de naam en het nummer van de beller, wat er speelt, waar, en hoe kansrijk het is. Via WhatsApp of e-mail.</p></details>
+          <details><summary>Wat kost het?</summary><p>Voor dakdekkers zijn er vaste pakketten vanaf €299 per maand, <a href="/dakdekkers/#prijzen">bekijk ze hier</a>. Voor andere branches maken we een voorstel op maat. Geen setupkosten.</p></details>
+          <details><summary>Moet ik zelf iets instellen?</summary><p>Nee. Wij richten Aivy volledig voor je in. Wil je later iets veranderen aan de vragen of je werkgebied, dan regelen wij dat.</p></details>
+          <details><summary>Wat is de gratis gemiste-oproepentest?</summary><p>We brengen samen in kaart hoeveel telefoontjes je nu mist en wat dat je mogelijk kost. Vrijblijvend, zodat je zelf kunt beslissen of Aivy iets voor je is.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section" id="gratis-test">
-      <div class="container">
-        <div class="cta-box">
-          <div>
-            <span class="eyebrow" style="color:#b9a9ff">Gratis en vrijblijvend</span>
-            <h2>Hoeveel klanten mis je nu aan de telefoon?</h2>
-            <p>Met de gratis gemiste-oproepentest zie je zwart op wit hoeveel telefoontjes er blijven liggen. Daarna weet je of Aivy voor jou iets oplevert.</p>
-            <ul class="checks">
-              <li>Geen kosten, geen verplichtingen</li>
-              <li>Inzicht in je gemiste oproepen</li>
-              <li>Eerlijk advies, ook als Aivy niet bij je past</li>
-            </ul>
-          </div>
-          <form class="lead-form">
-            <label for="naam">Naam</label>
-            <input id="naam" name="naam" required autocomplete="name" />
-            <label for="bedrijf">Bedrijfsnaam</label>
-            <input id="bedrijf" name="bedrijf" required autocomplete="organization" />
-            <label for="branche">Branche</label>
-            <select id="branche" name="branche" required>
-              <option value="">Kies je branche</option>
-              <option>Dakdekker</option>
-              <option>Installateur</option>
-              <option>Badkamer / verbouw</option>
-              <option>Schilder</option>
-              <option>Hovenier</option>
-              <option>Anders</option>
-            </select>
-            <label for="telefoon">Telefoonnummer</label>
-            <input id="telefoon" name="telefoon" type="tel" required autocomplete="tel" />
-            <label for="email">E-mailadres</label>
-            <input id="email" name="email" type="email" required autocomplete="email" />
-            <button type="submit" class="btn btn-primary">Vraag de gratis test aan</button>
-            <p class="form-msg" role="status"></p>
-            <p class="form-note">We gebruiken je gegevens alleen om contact met je op te nemen over de test.</p>
-          </form>
+    <section class="band night" id="gratis-test">
+      <div class="wrap cta">
+        <div>
+          <h2>Hoeveel klanten mis je nu aan de telefoon?</h2>
+          <p class="intro" style="color:#d9ccc6;margin-top:20px">Met de gratis gemiste-oproepentest zie je zwart op wit hoeveel telefoontjes er blijven liggen. Daarna weet je of Aivy iets voor je oplevert.</p>
+          <ul>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Geen kosten en geen verplichtingen</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Inzicht in je gemiste oproepen</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Eerlijk advies, ook als Aivy niet bij je past</li>
+          </ul>
         </div>
+        <form class="lead">
+          <h3>Vraag de gratis test aan</h3>
+          <div class="two">
+            <div><label for="naam">Naam</label><input id="naam" name="naam" required autocomplete="name" /></div>
+            <div><label for="bedrijf">Bedrijf</label><input id="bedrijf" name="bedrijf" required autocomplete="organization" /></div>
+          </div>
+          <label for="branche">Branche</label>
+          <select id="branche" name="branche" required>
+            <option value="">Kies je branche</option>
+            <option>Dakdekker</option><option>Installateur</option><option>Badkamer of verbouw</option><option>Schilder</option><option>Hovenier</option><option>Anders</option>
+          </select>
+          <div class="two">
+            <div><label for="telefoon">Telefoon</label><input id="telefoon" name="telefoon" type="tel" required autocomplete="tel" /></div>
+            <div><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email" /></div>
+          </div>
+          <button type="submit" class="btn main">Vraag de gratis test aan</button>
+          <p class="form-msg" role="status"></p>
+          <p class="fine">We gebruiken je gegevens alleen om contact met je op te nemen over de test.</p>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <a href="/" class="logo" style="margin-bottom:10px"><span class="logo-mark">A</span>Aivy</a>
-        <p>AI-telefoonassistent voor drukke ondernemers.</p>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a href="/" class="logo light"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#e2512a"/><g fill="#fff"><rect x="7" y="17" width="3.6" height="6" rx="1.8"/><rect x="12.6" y="13" width="3.6" height="14" rx="1.8"/><rect x="18.2" y="9" width="3.6" height="22" rx="1.8"/><rect x="23.8" y="13" width="3.6" height="14" rx="1.8"/><rect x="29.4" y="16" width="3.6" height="8" rx="1.8"/></g></svg><b>aivy</b></a>
+          <p class="tag">De telefoonassistent die opneemt als jij het druk hebt.</p>
+        </div>
+        <div><h4>Aivy</h4><ul><li><a href="/#zo-werkt-het">Zo werkt het</a></li><li><a href="/#branches">Branches</a></li><li><a href="/#vragen">Vragen</a></li></ul></div>
+        <div><h4>Branches</h4><ul><li><a href="/dakdekkers/">Dakdekkers</a></li><li><a href="/#branches">Installateurs</a></li><li><a href="/#branches">Badkamer en verbouw</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="#gratis-test">Gratis test aanvragen</a></li><li data-contact="email"></li><li data-contact="telefoon"></li><li data-contact="kvk"></li></ul></div>
       </div>
-      <div>
-        <p><strong>Contact</strong><br />
-          <a href="mailto:[E-MAILADRES]">[E-MAILADRES]</a><br />
-          <a href="tel:[TELEFOONNUMMER]">[TELEFOONNUMMER]</a><br />
-          KvK: [KVK-NUMMER]</p>
-      </div>
-      <div class="footer-links">
-        <a href="/dakdekkers/">Dakdekkers</a>
-        <a href="#vragen">Vragen</a>
-        <a href="[PRIVACYVERKLARING-URL]">Privacyverklaring</a>
-      </div>
+      <div class="base"><span>© 2026 Aivy AI</span><span data-contact="privacy"></span></div>
     </div>
-    <div class="container" style="margin-top:24px">© 2026 Aivy AI</div>
   </footer>
-
   <script src="/main.js"></script>
 </body>
 </html>
