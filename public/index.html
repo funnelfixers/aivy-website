@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=202612081624" />
+  <link rel="stylesheet" href="/styles.css?v=202612081750" />
 </head>
 <body>
   <header class="top">
@@ -31,7 +31,7 @@
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero photo" style="--photo:url('https://images.unsplash.com/photo-1749532125405-70950966b0e5?auto=format&fit=crop&w=2000&q=70')">
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <span class="kicker"><i></i>Telefoonassistent voor drukke vakmensen</span>
@@ -199,6 +199,7 @@
           </div>
 
           <div class="panel" role="tabpanel" id="p-dak" aria-labelledby="t-dak">
+            <img class="photo-img panel-img" src="https://images.unsplash.com/photo-1745478433539-90d9a2e8579e?auto=format&fit=crop&w=1400&q=70" alt="Dakpannen worden gelegd op een dak in aanbouw" loading="lazy" />
             <div>
               <h3>Jij staat op het dak, Aivy neemt op</h3>
               <p>Lekkages wachten niet tot jij 's avonds terugbelt. Aivy herkent spoed, scheidt het van offerteaanvragen en geeft je het adres, het type dak en de urgentie.</p>
@@ -217,6 +218,7 @@
           </div>
 
           <div class="panel" role="tabpanel" id="p-inst" aria-labelledby="t-inst" hidden>
+            <img class="photo-img panel-img" src="https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&fit=crop&w=1400&q=70" alt="Installateur werkt aan een boiler" loading="lazy" />
             <div>
               <h3>Storingen eerst, offertes daarna</h3>
               <p>Een kapotte ketel in januari is iets anders dan een vraag over zonnepanelen. Aivy maakt dat onderscheid en zet storingen bovenaan.</p>
@@ -235,6 +237,7 @@
           </div>
 
           <div class="panel" role="tabpanel" id="p-bad" aria-labelledby="t-bad" hidden>
+            <img class="photo-img panel-img" src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=70" alt="Moderne badkamer met inloopdouche" loading="lazy" />
             <div>
               <h3>Weet welke offerte de moeite waard is</h3>
               <p>Een complete badkamer of alleen een nieuwe kraan? Aivy vraagt naar het project, de planning en het budget, zodat jij niet voor niets langsrijdt.</p>
@@ -253,6 +256,7 @@
           </div>
 
           <div class="panel" role="tabpanel" id="p-schil" aria-labelledby="t-schil" hidden>
+            <img class="photo-img panel-img" src="https://images.unsplash.com/photo-1717281234297-3def5ae3eee1?auto=format&fit=crop&w=1400&q=70" alt="Schilder rolt een muur" loading="lazy" />
             <div>
               <h3>Binnen, buiten, groot of klein</h3>
               <p>Aivy vraagt waar het werk is, hoe groot en wanneer. Zo plan je je opnames slim en weet je vooraf of het in je agenda past.</p>
@@ -271,6 +275,7 @@
           </div>
 
           <div class="panel" role="tabpanel" id="p-hov" aria-labelledby="t-hov" hidden>
+            <img class="photo-img panel-img" src="https://images.unsplash.com/photo-1759497860802-9cba5782b455?auto=format&fit=crop&w=1400&q=70" alt="Hovenier met schep in een tuin" loading="lazy" />
             <div>
               <h3>Aanleg en onderhoud, gescheiden</h3>
               <p>Een nieuwe tuin is een ander gesprek dan maandelijks onderhoud. Aivy vraagt door en jij ziet meteen wat voor klus het is.</p>
@@ -292,15 +297,16 @@
     </section>
 
     <section class="band">
-      <div class="wrap">
-        <div class="head">
+      <div class="wrap split-photo">
+        <img class="photo-img" src="https://images.unsplash.com/photo-1646227655588-b44f246c04fb?auto=format&fit=crop&w=1200&q=70" alt="Vakman met helm aan de telefoon" loading="lazy" />
+        <div>
           <h2>In drie stappen live</h2>
-          <p class="intro">Jij hoeft niets te bouwen of te installeren. Wij doen het werk, jij keurt het goed.</p>
-        </div>
-        <div class="steps">
-          <div class="step"><span class="dot">1</span><h3>Kennismaken</h3><p>We bespreken je werk, je regio en wat voor jou een goede klant is. Daar stemmen we de vragen op af.</p></div>
-          <div class="step"><span class="dot">2</span><h3>Inrichten en proefbellen</h3><p>Wij zetten Aivy op en jij belt zelf een paar keer proef. Pas als het goed voelt, gaan we live.</p></div>
-          <div class="step"><span class="dot">3</span><h3>Doorschakelen</h3><p>Je houdt je eigen nummer. Wat jij niet opneemt, gaat naar Aivy. Jij krijgt de samenvattingen.</p></div>
+          <p class="intro" style="margin:20px 0 40px">Jij hoeft niets te bouwen of te installeren. Wij doen het werk, jij keurt het goed.</p>
+          <div class="stack-steps">
+            <div class="step"><span class="dot">1</span><h3>Kennismaken</h3><p>We bespreken je werk, je regio en wat voor jou een goede klant is. Daar stemmen we de vragen op af.</p></div>
+            <div class="step"><span class="dot">2</span><h3>Inrichten en proefbellen</h3><p>Wij zetten Aivy op en jij belt zelf een paar keer proef. Pas als het goed voelt, gaan we live.</p></div>
+            <div class="step"><span class="dot">3</span><h3>Doorschakelen</h3><p>Je houdt je eigen nummer. Wat jij niet opneemt, gaat naar Aivy. Jij krijgt de samenvattingen.</p></div>
+          </div>
         </div>
       </div>
     </section>
@@ -382,9 +388,9 @@
         <div><h4>Branches</h4><ul><li><a href="/dakdekkers/">Dakdekkers</a></li><li><a href="/#branches">Installateurs</a></li><li><a href="/#branches">Badkamer en verbouw</a></li></ul></div>
         <div><h4>Contact</h4><ul><li><a href="#gratis-test">Gratis test aanvragen</a></li><li data-contact="email"></li><li data-contact="telefoon"></li><li data-contact="kvk"></li></ul></div>
       </div>
-      <div class="base"><span>© 2026 Aivy AI</span><span data-contact="privacy"></span></div>
+      <div class="base"><span>© 2026 Aivy AI · Foto's via <a href="https://unsplash.com">Unsplash</a></span><span data-contact="privacy"></span></div>
     </div>
   </footer>
-  <script src="/main.js?v=202612081624"></script>
+  <script src="/main.js?v=202612081750"></script>
 </body>
 </html>
