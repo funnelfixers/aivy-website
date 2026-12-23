@@ -21,3 +21,12 @@ Alle foto's komen van Unsplash (gratis Unsplash-licentie, geen Unsplash+), gelad
 - Vakman aan de telefoon: photo-1646227655588-b44f246c04fb (Marc Zeman)
 - Branche-tabs: photo-1676210134190-3f2c0d5cf58d, photo-1584622650111-993a426fbf0a, photo-1717281234297-3def5ae3eee1, photo-1759497860802-9cba5782b455
 Vervangen: zoek de id in de HTML en zet er een andere Unsplash-id voor in de plaats.
+
+## AI-vindbaarheid
+
+- Landingspagina: `/ai-vindbaarheid/`; gratis scan en vrijblijvende abonnementsaanmelding.
+- Aanvragen: `POST /api/ai-vindbaarheid/aanvraag`. Te vinden in Railway-logs onder `NIEUWE AI-VINDBAARHEID AANVRAAG`.
+- **Leadopvolging:** stel `AIVY_VISIBILITY_LEAD_WEBHOOK_URL` in voor een eigen beveiligde webhook (bijv. CRM). Als die ontbreekt, wordt de bestaande `LEAD_WEBHOOK_URL` gebruikt. Zonder webhook moeten aanvragen handmatig uit de logs worden opgevolgd. Logs zijn geen duurzaam CRM; richt vóór actieve acquisitie betrouwbare opslag, melding en passende bewaartermijnen in.
+- **Betalingen:** maak in Stripe een terugkerend product aan voor €99 EUR per maand excl. btw, met passende belastinginstellingen en maandelijkse opzegmogelijkheid. Gebruik de gecontroleerde *live* Stripe Payment Link als Railway-variabele `AIVY_VISIBILITY_PAYMENT_LINK` (`https://buy.stripe.com/...`). De server weigert testlinks en externe checkout-hosts. Checkout schakelt na herstart automatisch in. Controleer het bedrag, de termijn, btw en abonnementsvoorwaarden in Stripe vóór ingebruikname. Zet ook de Stripe-klantenportal en betaalbevestiging aan.
+- Zolang er geen betalingslink is ingesteld, toont de pagina een vrijblijvende aanmelding; er wordt niets afgeschreven.
+- De scan, geautomatiseerde website-optimalisatie, betalingstriggers, abonnementsopvolging en maandrapportage zijn nog niet geïmplementeerd; het rapport op de pagina bevat expliciet fictieve voorbeelddata. Regel ook bedrijfsgegevens, privacyverklaring en abonnementsvoorwaarden vóór commerciële lancering.
