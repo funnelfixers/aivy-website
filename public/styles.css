@@ -49,9 +49,9 @@ p { margin: 0 0 1em; }
 .head .intro { margin: 0; }
 
 /* Logo */
-.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+.logo { display: inline-flex; align-items: center; gap: 5px; text-decoration: none; color: var(--ink); }
 .logo svg { width: 36px; height: 36px; flex: none; }
-.logo b { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.05em; line-height: 1; }
+.logo b { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.08em; line-height: 1; }
 .logo.light { color: #fff; }
 
 /* Header */

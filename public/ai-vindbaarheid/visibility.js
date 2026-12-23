@@ -81,6 +81,52 @@
     demo.classList.add("is-switching");
   }));
 
+  // Subtle, one-time scroll-triggered product motion.
+  const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
+  const motionItems = [...document.querySelectorAll(".motion-item")];
+  const finishMotion = item => {
+    item.classList.add("is-visible");
+    item.querySelectorAll("[data-count]").forEach(node => { node.textContent = node.dataset.count; });
+  };
+  if ("IntersectionObserver" in window && !motionPreference.matches) {
+    document.documentElement.classList.add("motion-ready");
+    const animateCount = node => {
+      const target = Number(node.dataset.count);
+      if (!Number.isFinite(target)) return;
+      const duration = 950;
+      const start = performance.now();
+      const tick = now => {
+        if (motionPreference.matches) {
+          node.textContent = String(target);
+          return;
+        }
+        const t = Math.min(1, (now - start) / duration);
+        const eased = 1 - Math.pow(1 - t, 3);
+        node.textContent = String(Math.round(target * eased));
+        if (t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const item = entry.target;
+        observer.unobserve(item);
+        item.classList.add("is-visible");
+        item.querySelectorAll("[data-count]").forEach(animateCount);
+      });
+    }, { threshold: 0.13, rootMargin: "0px 0px -15px 0px" });
+    motionItems.forEach(item => observer.observe(item));
+    motionPreference.addEventListener("change", event => {
+      if (!event.matches) return;
+      observer.disconnect();
+      document.documentElement.classList.remove("motion-ready");
+      motionItems.forEach(finishMotion);
+    });
+  } else {
+    motionItems.forEach(finishMotion);
+  }
+
   fetch("/api/ai-vindbaarheid/config", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(cfg => {
     if (!cfg || !cfg.checkoutAvailable) return;
     mainCta.href = "/ai-vindbaarheid/bestellen";
