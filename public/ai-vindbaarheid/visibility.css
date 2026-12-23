@@ -434,3 +434,100 @@
  .motion-ready .motion-item .mini-document{translate:none;opacity:1}
  .motion-ready .motion-item .mini-check{scale:1;opacity:1}
 }
+
+/* Apple-inspired hierarchy: fewer heavy text treatments, legible UI labels,
+   strong display typography, measured spacing and a distinct Aivy wordmark. */
+.visibility{line-height:1.6}
+.visibility h1,.visibility h2,.visibility h3{font-family:var(--display);font-weight:700;letter-spacing:-.043em}
+.visibility h1{font-size:clamp(3.1rem,4.7vw,4.5rem);line-height:1.055;text-wrap:initial}
+.visibility h2{font-size:clamp(2.2rem,3.8vw,3.8rem);line-height:1.1;letter-spacing:-.045em;text-wrap:balance}
+.visibility h3{font-size:1.3rem;line-height:1.25;letter-spacing:-.025em;text-wrap:balance}
+.visibility .menu a{font-weight:400;font-size:.92rem;letter-spacing:-.01em}
+.visibility .menu .btn{font-weight:700;font-size:.87rem}
+.visibility .btn.small{min-height:44px}
+.visibility .logo{gap:4px}
+.visibility .logo b{font-size:1.78rem;line-height:1.07;letter-spacing:-.075em}
+.eyebrow{font-size:.77rem;letter-spacing:.015em;font-weight:700;margin-bottom:19px}
+.hero-description{font-size:1.1rem;line-height:1.7;letter-spacing:-.012em;margin:24px 0 29px;max-width:510px}
+.hero-input-wrap .btn{font-size:.87rem;letter-spacing:-.02em}
+.hero-subline{font-size:.76rem}
+.hero-pricing-link{font-size:.85rem}
+.hero-photo-score .opportunity-head strong,.demo-brand strong{font-family:var(--display);font-weight:700;letter-spacing:-.015em;font-size:1rem}
+.hero-photo-score .comparison-row>div:first-child{font-size:.8rem}
+.hero-photo-score .comparison-row strong{font-weight:700}
+.hero-photo-score .photo-demo-link{font-size:.76rem;font-weight:700}
+.example-label,.demo-tag{font-size:.7rem;font-weight:400}
+.demo-brand small,.query-label,.response-header>span:last-child,.demo-result small,.mention,.demo-disclaimer{font-size:.7rem;line-height:1.45}
+.demo-platforms .demo-tab{font-size:.72rem;font-weight:400}
+.demo-platforms .demo-tab.active{font-weight:700}
+.demo-query p{font-size:.86rem;font-weight:400;line-height:1.55}
+.demo-response>p{font-size:.82rem;line-height:1.5}
+.demo-result strong,.response-header strong{font-size:.84rem;font-weight:700}
+.demo-status small{font-size:.73rem}
+.demo-status strong{font-size:.84rem}
+.mention{font-weight:700}
+.platform-list li{font-family:var(--display);font-weight:700;letter-spacing:-.045em}
+.section-description{font-size:1.05rem;line-height:1.75;letter-spacing:-.01em;max-width:540px}
+.text-link,.dark-link{font-weight:700;letter-spacing:-.015em}
+.step-index,.step-visual-caption{font-weight:400}
+.step-index{font-size:.75rem}
+.step-card h3{font-size:1.23rem;letter-spacing:-.025em}
+.step-card p{font-size:.9rem;line-height:1.7}
+.check-list{font-size:.94rem;line-height:1.55;gap:12px}
+.price-heading strong{font-family:var(--display);font-weight:700;font-size:1.16rem;letter-spacing:-.018em}
+.price-amount{font-family:var(--display);font-weight:700;font-size:4.7rem;letter-spacing:-.065em;line-height:1.12}
+.price-amount small,.kpi-delta{font-family:var(--font);letter-spacing:0}
+.price-amount small{font-weight:400}
+.report-kpi>div:first-child strong{font-family:var(--display);font-weight:700;letter-spacing:-.055em;line-height:1.12}
+.report-kpi>div:first-child small,.report-platform-table .table-head,.chart-axis,.chart-column>span,.stage-caption,.report-action small{font-size:.72rem;line-height:1.4}
+.report-platform-table>div{font-size:.8rem;line-height:1.45}
+.report-kpi .kpi-delta small{font-size:.69rem}
+.report-action strong{font-size:.82rem}
+.faq-list summary{font-weight:700;font-size:1rem;letter-spacing:-.015em;line-height:1.5}
+.visibility-form h3{font-family:var(--display);font-weight:700;font-size:1.45rem}
+.visibility-form>label{font-size:.86rem;font-weight:700}
+.visibility-form .marketing-choice,.form-privacy,#purchase-note{font-size:.77rem;line-height:1.5}
+.visibility-form>input:not([type=hidden]){font-size:1rem}
+@media(min-width:761px){
+ .hero-shell{padding-block:53px}
+ .visibility-opportunity,.visibility-report-section,.visibility-how,.visibility-faq{padding-block:clamp(70px,8vw,108px)}
+}
+@media(max-width:1150px) and (min-width:941px){
+ .hero-shell h1{font-size:clamp(3rem,5.25vw,4rem)}
+}
+@media(max-width:940px) and (min-width:761px){
+ .hero-shell h1{font-size:clamp(2.65rem,5.45vw,3.65rem)}
+ .hero-shell{padding-block:35px}
+ .hero-description{font-size:1rem}
+ .demo-platforms .demo-tab{font-size:.65rem}
+}
+@media(max-width:760px){
+ .visibility h1,.hero-shell h1{font-size:clamp(2.38rem,8.75vw,3.7rem);line-height:1.08;letter-spacing:-.045em}
+ .visibility h2{font-size:clamp(2.05rem,7.7vw,3.25rem);line-height:1.12}
+ .visibility .logo b{font-size:1.64rem}
+ .hero-description{font-size:1rem;line-height:1.65;margin:18px 0 23px}
+ .hero-input-wrap .btn{font-size:.89rem}
+ .hero-subline{font-size:.7rem}
+ .hero-pricing-link{font-size:.79rem}
+ .hero-photo-score .opportunity-head strong{font-size:.94rem}
+ .hero-photo-score .comparison-row>div:first-child{font-size:.78rem}
+ .hero-photo-score .photo-demo-link{font-size:.73rem}
+ .demo-platforms .demo-tab{font-size:.67rem}
+ .demo-brand strong{font-size:.9rem}
+ .demo-brand small,.demo-tag,.example-label{font-size:.64rem}
+ .demo-query p{font-size:.82rem}
+ .demo-response>p{font-size:.78rem}
+ .demo-result small,.mention,.response-header>span:last-child,.demo-disclaimer{font-size:.65rem}
+ .demo-result strong,.response-header strong{font-size:.81rem}
+ .section-description{font-size:1rem;line-height:1.65}
+ .step-card h3{font-size:1.1rem;line-height:1.25}
+ .step-card p{font-size:.86rem;line-height:1.6}
+ .step-index{font-size:.72rem;color:var(--vbrand)}
+ .price-amount{font-size:4.1rem}
+ .visibility-form h3{font-size:1.36rem}
+}
+@media(max-width:380px){
+ .hero-shell h1{font-size:2.2rem}
+ .demo-platforms .demo-tab{font-size:.62rem}
+ .hero-subline{font-size:.66rem}
+}
