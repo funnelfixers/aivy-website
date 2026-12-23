@@ -423,3 +423,17 @@ form.lead { background: #fff; color: var(--ink); border-radius: 24px; padding: 3
 @media (max-width: 600px) { .plans.carousel { grid-auto-columns: 86%; gap: 14px; } .plan.pick { order: 0; } }
 .phone { color: var(--ink); }
 .aivy-bubble img { width: 96px; height: 96px; }
+
+/* Extra product link on the homepage. Collapse navigation earlier at tablet widths. */
+@media (min-width: 941px) and (max-width: 1150px) {
+  .home-nav .menu { gap: 16px; }
+  .home-nav .menu a { font-size: .86rem; white-space: nowrap; }
+  .home-nav .menu .btn { padding: 0 15px; }
+}
+@media (max-width: 940px) and (min-width: 761px) {
+  .home-nav .burger { display: block; }
+  .home-nav .menu { display: none; position: absolute; top: 76px; left: 0; right: 0; flex-direction: column; align-items: stretch; background: #fff; padding: 16px 24px 24px; border-bottom: 1px solid var(--line); gap: 4px; }
+  .home-nav .menu.open { display: flex; }
+  .home-nav .menu a { padding: 12px 0; font-size: 1.05rem; }
+  .home-nav .menu a.btn { margin-top: 8px; }
+}
