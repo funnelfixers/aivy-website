@@ -14,7 +14,7 @@ const CONTACT = {
       const open = menu.classList.toggle("open");
       burger.setAttribute("aria-expanded", open ? "true" : "false");
     });
-    menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => menu.classList.remove("open")));
+    menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => { menu.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); }));
   }
 
   // Contact in footer
@@ -48,12 +48,36 @@ const CONTACT = {
     const eur = new Intl.NumberFormat("nl-NL", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
     const ids = ["gemist", "kans", "waarde"];
     const fmt = { gemist: (v) => v + " per week", kans: (v) => v + "%", waarde: (v) => eur.format(v) };
+    const num = document.getElementById("calc-num");
+    let shown = null, frame = 0;
+    const show = (target) => {
+      cancelAnimationFrame(frame);
+      if (shown === null || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        shown = target;
+        num.textContent = eur.format(target);
+        return;
+      }
+      const from = shown, start = performance.now();
+      const tick = (now) => {
+        const t = Math.min(1, (now - start) / 220);
+        shown = t === 1 ? target : Math.round((from + (target - from) * (1 - (1-t)**3)) / 10) * 10;
+        num.textContent = eur.format(shown);
+        if (t < 1) frame = requestAnimationFrame(tick);
+      };
+      frame = requestAnimationFrame(tick);
+    };
     const run = () => {
       const v = Object.fromEntries(ids.map((id) => [id, Number(document.getElementById(id).value)]));
-      ids.forEach((id) => { document.getElementById(id + "-out").textContent = fmt[id](v[id]); });
+      ids.forEach((id) => {
+        const input = document.getElementById(id);
+        const label = fmt[id](v[id]);
+        document.getElementById(id + "-out").textContent = label;
+        input.setAttribute("aria-valuetext", label);
+        input.style.setProperty("--progress", ((v[id] - Number(input.min)) / (Number(input.max) - Number(input.min)) * 100) + "%");
+      });
       const klussen = v.gemist * 52 / 12 * (v.kans / 100);
       const omzet = klussen * v.waarde;
-      document.getElementById("calc-num").textContent = eur.format(Math.round(omzet / 10) * 10);
+      show(Math.round(omzet / 10) * 10);
       document.getElementById("calc-sum").textContent =
         `${v.gemist} gemiste oproepen × 4,33 weken × ${v.kans}% × ${eur.format(v.waarde)} = ongeveer ${klussen.toFixed(1).replace(".", ",")} klussen per maand`;
     };
@@ -109,11 +133,32 @@ const CONTACT = {
         dots.querySelectorAll("i").forEach((d, n) => d.classList.toggle("on", n === last));
       }
     };
-    if (prev) prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
-    if (next) next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
+    if (prev) prev.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" }));
+    if (next) next.addEventListener("click", () => track.scrollBy({ left: step(), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" }));
     track.addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
     const ro = new ResizeObserver(update);
     ro.observe(track);
     update();
+  });
+}
+
+/* One-time motion: content remains visible without JavaScript. */
+if (document.body.classList.contains("voice-page") && "IntersectionObserver" in window
+  && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.documentElement.classList.add("voice-motion-ready");
+  const targets = ".voice-summary, .strip .wrap > div, .meet-art, .transcript, .fcard, .stack-steps .step";
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: .12 });
+  document.querySelectorAll(targets).forEach((el, i) => {
+    el.style.setProperty("--voice-delay", (i % 3) * 50 + "ms");
+    observer.observe(el);
+  });
+  document.querySelectorAll(".transcript .row").forEach((el,i) => {
+    el.style.setProperty("--voice-delay", Math.min(i,5) * 60 + "ms");
   });
 }

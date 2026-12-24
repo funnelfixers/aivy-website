@@ -10,8 +10,9 @@
   <link rel="preload" href="/fonts/manrope-bold.woff2?v=1" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-regular.woff2?v=1" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css?v=20261224-3" />
+  <link rel="stylesheet" href="/voice.css?v=20261224-1" />
 </head>
-<body>
+<body class="voice-page voice-roof">
   <header class="top">
     <div class="wrap nav">
       <a href="/" class="logo" aria-label="Aivy, naar de homepage">
@@ -31,15 +32,16 @@
   </header>
 
   <main>
-    <section class="hero photo" style="--photo:url('https://images.unsplash.com/photo-1726589004565-bedfba94d3a2?auto=format&fit=crop&w=2000&q=70')">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
+    <section class="voice-hero">
+      <div class="wrap">
+        <div class="voice-hero-shell">
+          <div class="hero-copy">
           <span class="kicker"><i></i>Voor dakdekkers met 2 tot 20 man</span>
-          <h1>Jij staat op het dak. Aivy neemt op.</h1>
+          <h1>Jij staat op het dak. <em>Aivy neemt op.</em></h1>
           <p class="intro">Lekkages en offerteaanvragen komen binnen als jij geen hand vrij hebt. Aivy neemt op, vraagt door en stuurt je een samenvatting met spoed bovenaan. Jij belt terug wanneer het uitkomt.</p>
           <div class="btns">
-            <a href="#gratis-test" class="btn main">Vraag de gratis gemiste-oproepentest aan</a>
-            <a href="#prijzen" class="btn line">Bekijk de prijzen</a>
+            <a href="#gratis-test" class="btn main">Vraag de gratis test aan <span aria-hidden="true">→</span></a>
+            <a href="#prijzen" class="btn line">Bekijk de prijzen <span aria-hidden="true">→</span></a>
           </div>
           <ul class="assure">
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Vanaf €299 per maand</li>
@@ -47,62 +49,21 @@
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Je eigen nummer blijft</li>
           </ul>
         </div>
-
-        <div class="hero-art roof-art">
-          <svg class="pattern" style="opacity:1" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <pattern id="pannen" width="64" height="72" patternUnits="userSpaceOnUse">
-                <rect width="64" height="72" fill="#c9431f"/>
-                <path d="M0 0h32v26a16 10 0 0 1-32 0z" fill="#e2512a"/>
-                <path d="M32 0h32v26a16 10 0 0 1-32 0z" fill="#d84a24"/>
-                <path d="M-16 36h32v26a16 10 0 0 1-32 0z" fill="#dc4d27"/>
-                <path d="M16 36h32v26a16 10 0 0 1-32 0z" fill="#e2512a"/>
-                <path d="M48 36h32v26a16 10 0 0 1-32 0z" fill="#d84a24"/>
-                <path d="M2 2h3v22" stroke="#ef7a52" stroke-width="2" fill="none" opacity=".6"/>
-                <path d="M18 38h3v22" stroke="#ef7a52" stroke-width="2" fill="none" opacity=".6"/>
-              </pattern>
-            </defs>
-            <rect width="600" height="800" fill="url(#pannen)"/>
-          </svg>
-          <div class="phone" role="img" aria-label="Voorbeeld: samenvattingen van Aivy voor een dakdekker in WhatsApp">
-            <div class="screen">
-              <div class="status"><span>10:14</span><span class="island"></span><span class="icons"><svg width="16" height="11" viewBox="0 0 16 11"><rect x="0" y="7" width="3" height="4" rx="1" fill="#1b1411"/><rect x="4.3" y="5" width="3" height="6" rx="1" fill="#1b1411"/><rect x="8.6" y="2.5" width="3" height="8.5" rx="1" fill="#1b1411"/><rect x="12.9" y="0" width="3" height="11" rx="1" fill="#1b1411"/></svg><svg width="24" height="11" viewBox="0 0 24 11"><rect x=".5" y=".5" width="20" height="10" rx="3" fill="none" stroke="#1b1411"/><rect x="2" y="2" width="14" height="7" rx="1.5" fill="#1b1411"/><rect x="21.5" y="3.5" width="2" height="4" rx="1" fill="#1b1411"/></svg></span></div>
-              <div class="app-bar">
-                <span class="av"><svg viewBox="0 0 40 40"><path d="M27.5 31.2V19.8a10.2 10.2 0 1 0-3.1 7.3" fill="none" stroke="#fff" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27.5" cy="5.8" r="3.1" fill="#fff"/></svg></span>
-                <div><b>Aivy</b><small>3 nieuwe gesprekken</small></div>
+          <div class="voice-art">
+            <img class="voice-photo" src="/photos/roofer-hero.webp" alt="Dakdekker werkt aan een pannendak met veiligheidsharnas" width="768" height="960" fetchpriority="high" />
+            <div class="voice-summary voice-motion">
+              <div class="voice-summary-top">
+                <img src="/logo.svg?v=20261224-2" alt="" width="34" height="34" />
+                <div><b>Samenvatting via WhatsApp</b><small>Voorbeeld van Aivy</small></div>
+                <span class="voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
               </div>
-              <div class="chat">
-                <span class="day">Vandaag</span>
-                <div class="msg">
-                  <div class="t"><b>Lekkage slaapkamer</b><span class="pill hot">Spoed</span></div>
-                  <ul>
-                    <li>Water door plafond, sinds de bui van vannacht</li>
-                    <li>Plat dak, Amersfoort</li>
-                    <li>Mevr. De Vries, wil vandaag iemand langs</li>
-                  </ul>
-                  <span class="time">10:02</span>
-                </div>
-                <div class="msg">
-                  <div class="t"><b>Dak vervangen</b><span class="pill warm">Warm</span></div>
-                  <ul>
-                    <li>Pannendak rijtjeshuis, ca. 60 m²</li>
-                    <li>Hilversum, gewenst dit voorjaar</li>
-                    <li>Vraagt 2 andere offertes op</li>
-                  </ul>
-                  <span class="time">09:31</span>
-                </div>
-                <div class="msg">
-                  <div class="t"><b>Dakgoot schoonmaken</b><span class="pill cool">Lauw</span></div>
-                  <ul>
-                    <li>Eenmalig, Baarn</li>
-                  </ul>
-                  <span class="time">08:47</span>
-                </div>
+              <div class="voice-summary-body">
+                <div class="voice-summary-title"><strong>Lekkage slaapkamer</strong><span class="pill hot">Spoed</span></div>
+                <p>Water door plafond · Amersfoort</p>
+                <div class="voice-summary-status"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg> Vandaag bereikbaar</div>
               </div>
             </div>
           </div>
-          <div class="aivy-bubble"><img src="/aivy.svg" alt="Aivy" width="84" height="84" /><span>Ga maar door met je werk, ik neem wel op.</span></div>
-          <span class="sample-note">Voorbeeld met verzonnen gegevens</span>
         </div>
       </div>
     </section>
@@ -340,13 +301,13 @@
           <a href="/" class="logo light"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M27.5 31.2V19.8a10.2 10.2 0 1 0-3.1 7.3" fill="none" stroke="#dc4f2e" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27.5" cy="5.8" r="3.1" fill="#dc4f2e"/></svg><b>aivy</b></a>
           <p class="tag">De telefoonassistent die opneemt als jij het druk hebt.</p>
         </div>
-        <div><h4>Aivy</h4><ul><li><a href="/#zo-werkt-het">Zo werkt het</a></li><li><a href="/#branches">Branches</a></li><li><a href="/#vragen">Vragen</a></li></ul></div>
+        <div><h4>Aivy</h4><ul><li><a href="/#zo-werkt-het">Zo werkt het</a></li><li><a href="/#branches">Branches</a></li><li><a href="/#vragen">Vragen</a></li><li><a href="/ai-vindbaarheid/">AI-vindbaarheid</a></li></ul></div>
         <div><h4>Branches</h4><ul><li><a href="/dakdekkers/">Dakdekkers</a></li><li><a href="/#branches">Installateurs</a></li><li><a href="/#branches">Badkamer en verbouw</a></li></ul></div>
         <div><h4>Contact</h4><ul><li><a href="#gratis-test">Gratis test aanvragen</a></li><li data-contact="email"></li><li data-contact="telefoon"></li><li data-contact="kvk"></li></ul></div>
       </div>
-      <div class="base"><span>© 2026 Aivy AI · Foto's via <a href="https://unsplash.com">Unsplash</a></span><span data-contact="privacy"></span></div>
+      <div class="base"><span>© 2026 Aivy AI · Beeld: <a href="https://unsplash.com">Unsplash</a> en illustratieve sfeerbeelden</span><span data-contact="privacy"></span></div>
     </div>
   </footer>
-  <script src="/main.js?v=202612081915"></script>
+  <script src="/main.js?v=20261224-voice1"></script>
 </body>
 </html>

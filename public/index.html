@@ -10,8 +10,9 @@
   <link rel="preload" href="/fonts/manrope-bold.woff2?v=1" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-regular.woff2?v=1" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css?v=20261224-3" />
+  <link rel="stylesheet" href="/voice.css?v=20261224-1" />
 </head>
-<body>
+<body class="voice-page voice-home">
   <header class="top">
     <div class="wrap nav home-nav">
       <a href="/" class="logo" aria-label="Aivy, naar de homepage">
@@ -32,15 +33,16 @@
   </header>
 
   <main>
-    <section class="hero photo" style="--photo:url('https://images.unsplash.com/photo-1749532125405-70950966b0e5?auto=format&fit=crop&w=2000&q=70')">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
+    <section class="voice-hero">
+      <div class="wrap">
+        <div class="voice-hero-shell">
+          <div class="hero-copy">
           <span class="kicker"><i></i>Telefoonassistent voor drukke vakmensen</span>
-          <h1>De telefoon gaat. Jij werkt door.</h1>
+          <h1>De telefoon gaat. <em>Jij werkt door.</em></h1>
           <p class="intro">Aivy neemt op als jij het druk hebt, stelt de vragen die jij ook zou stellen en stuurt je direct daarna een samenvatting via WhatsApp. Jij belt alleen terug wie echt iets oplevert.</p>
           <div class="btns">
-            <a href="#gratis-test" class="btn main">Vraag de gratis gemiste-oproepentest aan</a>
-            <a href="#zo-werkt-het" class="btn line">Lees een gesprek mee</a>
+            <a href="#gratis-test" class="btn main">Vraag de gratis test aan <span aria-hidden="true">→</span></a>
+            <a href="#zo-werkt-het" class="btn line">Lees een gesprek mee <span aria-hidden="true">→</span></a>
           </div>
           <ul class="assure">
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Je houdt je eigen nummer</li>
@@ -48,55 +50,21 @@
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Wij richten alles in</li>
           </ul>
         </div>
-
-        <div class="hero-art">
-          <svg class="pattern" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <g fill="none" stroke="#fff" stroke-width="2">
-              <circle cx="300" cy="400" r="120"/><circle cx="300" cy="400" r="200"/><circle cx="300" cy="400" r="280"/><circle cx="300" cy="400" r="360"/><circle cx="300" cy="400" r="440"/><circle cx="300" cy="400" r="520"/>
-            </g>
-          </svg>
-          <div class="phone" role="img" aria-label="Voorbeeld: Aivy neemt een gesprek aan en stuurt een samenvatting via WhatsApp">
-            <div class="screen">
-              <div class="status"><span>14:32</span><span class="island"></span><span class="icons"><svg width="16" height="11" viewBox="0 0 16 11"><rect x="0" y="7" width="3" height="4" rx="1" fill="#1b1411"/><rect x="4.3" y="5" width="3" height="6" rx="1" fill="#1b1411"/><rect x="8.6" y="2.5" width="3" height="8.5" rx="1" fill="#1b1411"/><rect x="12.9" y="0" width="3" height="11" rx="1" fill="#1b1411"/></svg><svg width="24" height="11" viewBox="0 0 24 11"><rect x=".5" y=".5" width="20" height="10" rx="3" fill="none" stroke="#1b1411"/><rect x="2" y="2" width="14" height="7" rx="1.5" fill="#1b1411"/><rect x="21.5" y="3.5" width="2" height="4" rx="1" fill="#1b1411"/></svg></span></div>
-              <div class="app-bar">
-                <span class="av"><svg viewBox="0 0 40 40"><path d="M27.5 31.2V19.8a10.2 10.2 0 1 0-3.1 7.3" fill="none" stroke="#fff" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27.5" cy="5.8" r="3.1" fill="#fff"/></svg></span>
-                <div><b>Aivy</b><small>jouw telefoonassistent</small></div>
+          <div class="voice-art">
+            <img class="voice-photo" src="/photos/technician-hero.webp" alt="Installateur werkt aan een cv-installatie" width="768" height="755" fetchpriority="high" />
+            <div class="voice-summary voice-motion">
+              <div class="voice-summary-top">
+                <img src="/logo.svg?v=20261224-2" alt="" width="34" height="34" />
+                <div><b>Samenvatting via WhatsApp</b><small>Voorbeeld van Aivy</small></div>
+                <span class="voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
               </div>
-              <div class="chat">
-                <span class="day">Vandaag</span>
-                <div class="callcard">
-                  <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
-                  <div><small>Nu in gesprek</small><b>06 4… · Utrecht</b></div>
-                </div>
-                <div class="msg">
-                  <div class="t"><b>Cv-ketel storing</b><span class="pill hot">Vandaag bellen</span></div>
-                  <ul>
-                    <li>Geen warm water sinds gisteren</li>
-                    <li>Utrecht-Oost, ketel ca. 12 jaar oud</li>
-                    <li>Thuis tot 17:00</li>
-                  </ul>
-                  <span class="time">14:21</span>
-                </div>
-                <div class="msg">
-                  <div class="t"><b>Offerte warmtepomp</b><span class="pill warm">Warm</span></div>
-                  <ul>
-                    <li>Hybride, tussenwoning 1998</li>
-                    <li>Wil starten in het voorjaar</li>
-                  </ul>
-                  <span class="time">13:47</span>
-                </div>
-                <div class="msg">
-                  <div class="t"><b>Prijsvraag kraan</b><span class="pill cold">Koud</span></div>
-                  <ul>
-                    <li>Wil alleen een prijs per uur</li>
-                  </ul>
-                  <span class="time">12:05</span>
-                </div>
+              <div class="voice-summary-body">
+                <div class="voice-summary-title"><strong>Cv-ketel storing</strong><span class="pill hot">Spoed</span></div>
+                <p>Geen warm water · Utrecht-Oost</p>
+                <div class="voice-summary-status"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg> Bereikbaar tot 17:00</div>
               </div>
             </div>
           </div>
-          <div class="aivy-bubble"><img src="/aivy.svg" alt="Aivy" width="84" height="84" /><span>Hoi, ik ben Aivy. Ik neem op als jij het druk hebt.</span></div>
-          <span class="sample-note">Voorbeeld met verzonnen gegevens</span>
         </div>
       </div>
     </section>
@@ -310,9 +278,9 @@
         <div><h4>Branches</h4><ul><li><a href="/dakdekkers/">Dakdekkers</a></li><li><a href="/#branches">Installateurs</a></li><li><a href="/#branches">Badkamer en verbouw</a></li></ul></div>
         <div><h4>Contact</h4><ul><li><a href="#gratis-test">Gratis test aanvragen</a></li><li data-contact="email"></li><li data-contact="telefoon"></li><li data-contact="kvk"></li></ul></div>
       </div>
-      <div class="base"><span>© 2026 Aivy AI · Foto's via <a href="https://unsplash.com">Unsplash</a></span><span data-contact="privacy"></span></div>
+      <div class="base"><span>© 2026 Aivy AI · Beeld: <a href="https://unsplash.com">Unsplash</a> en illustratieve sfeerbeelden</span><span data-contact="privacy"></span></div>
     </div>
   </footer>
-  <script src="/main.js?v=202612081915"></script>
+  <script src="/main.js?v=20261224-voice1"></script>
 </body>
 </html>
