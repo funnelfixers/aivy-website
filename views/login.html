@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Inloggen | Aivy CRM</title>
+  <link rel="icon" href="/logo.svg?v=20261224-2" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css?v=20261224-3" />
+  <link rel="stylesheet" href="/voice.css?v=20261224-1" />
+  <link rel="stylesheet" href="/demo-assets/demo.css?v=1" />
+</head>
+<body class="crm">
+  <main class="login">
+    <span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M27.5 31.2V19.8a10.2 10.2 0 1 0-3.1 7.3" fill="none" stroke="#dc4f2e" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27.5" cy="5.8" r="3.1" fill="#dc4f2e"/></svg><b>aivy</b></span>
+    <h1>Prospects en demo's</h1>
+    <form id="login">
+      <label for="wachtwoord">Wachtwoord</label>
+      <input type="password" id="wachtwoord" autocomplete="current-password" required autofocus />
+      <button class="btn main" type="submit">Inloggen</button>
+      <p class="melding" role="alert"></p>
+    </form>
+  </main>
+  <script>
+    document.getElementById("login").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const msg = document.querySelector(".melding");
+      msg.textContent = "";
+      try {
+        const r = await fetch("/api/crm/login", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ wachtwoord: document.getElementById("wachtwoord").value }) });
+        if (r.ok) return location.reload();
+        msg.textContent = (await r.json()).error;
+      } catch { msg.textContent = "Geen verbinding. Probeer het opnieuw."; }
+    });
+  </script>
+</body>
+</html>

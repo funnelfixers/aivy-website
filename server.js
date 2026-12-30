@@ -1,6 +1,7 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
+const demo = require("./lib/demo");
 
 const PORT = process.env.PORT || 8080;
 const ROOT = path.join(__dirname, "public");
@@ -137,8 +138,10 @@ http.createServer((req, res) => {
     return res.end();
   }
 
+  if (demo.handle(req, res, url.pathname)) return;
 
-  let p = decodeURIComponent(url.pathname);
+  let p;
+  try { p = decodeURIComponent(url.pathname); } catch { return send(res, 400, "Ongeldig"); }
   if (p.endsWith("/")) p += "index.html";
   const file = path.normalize(path.join(ROOT, p));
   if (!file.startsWith(ROOT)) return send(res, 403, "Verboden");

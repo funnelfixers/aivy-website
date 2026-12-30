@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Aivy voor [[bedrijf]]</title>
+  <link rel="icon" href="/logo.svg?v=20261224-2" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css?v=20261224-3" />
+  <link rel="stylesheet" href="/voice.css?v=20261224-1" />
+  <link rel="stylesheet" href="/demo-assets/demo.css?v=1" />
+</head>
+<body class="voice-page demo" data-token="[[token]]">
+  <header class="top"><div class="wrap nav"><span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M27.5 31.2V19.8a10.2 10.2 0 1 0-3.1 7.3" fill="none" stroke="#dc4f2e" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27.5" cy="5.8" r="3.1" fill="#dc4f2e"/></svg><b>aivy</b></span><span class="voor">Demo voor [[bedrijf]]</span></div></header>
+  <main>
+    <section class="demo-hero"><div class="wrap">
+      <div>
+        <h1>Zo neemt Aivy op voor <em>[[bedrijf]]</em></h1>
+        <p class="intro">Doe alsof je een klant bent met een probleem aan het dak. Aivy stelt de vragen en jij krijgt de samenvatting.</p>
+        <ul class="probeer">
+          <li>"Het lekt bij mij op zolder."</li>
+          <li>"Wat kost een nieuw plat dak?"</li>
+          <li>"Werken jullie ook bij mij in de buurt?"</li>
+        </ul>
+      </div>
+      <div class="toestel" data-staat="klaar">
+        <img src="/aivy.svg" alt="" width="120" height="120" />
+        <b class="wie">[[bedrijf]]</b>
+        <span class="staat" role="status">Klaar om op te nemen</span>
+        <span class="golf" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <button class="btn main bel" type="button">Bel Aivy</button>
+        <div class="tijdens" hidden>
+          <button class="btn stil" type="button" aria-pressed="false">Microfoon uit</button>
+          <button class="btn op" type="button">Ophangen</button>
+        </div>
+        <small>Je browser vraagt om je microfoon. Het gesprek wordt opgenomen en 30 dagen bewaard.</small>
+      </div>
+    </div></section>
+
+    <section class="band samenvatting" id="samenvatting" hidden><div class="wrap">
+      <div><h2>Dit krijg jij op je telefoon</h2><p class="intro">Je ziet meteen wie er belde, wat er speelt en of terugbellen haast heeft.</p></div>
+      <div class="kaart" aria-live="polite"></div>
+    </div></section>
+
+    <section class="band" id="rekenen"><div class="wrap">
+      <div class="head"><h2>Wat kosten gemiste gesprekken jou?</h2><p class="intro">Schuif naar je eigen cijfers. De uitkomst is een rekenvoorbeeld, geen belofte.</p></div>
+      <div class="calc">
+        <div class="inputs">
+          <div class="field"><label for="gemist">Gemiste gesprekken per maand <output id="gemist-out" for="gemist"></output></label><input type="range" id="gemist" min="1" max="100" value="20" /></div>
+          <div class="field"><label for="waarde">Gemiddelde opdrachtwaarde <output id="waarde-out" for="waarde"></output></label><input type="range" id="waarde" min="250" max="15000" step="250" value="2500" /></div>
+          <div class="field" style="margin-bottom:0"><label for="kans">Deel dat een klus was geworden <output id="kans-out" for="kans"></output></label><input type="range" id="kans" min="5" max="60" step="5" value="20" /></div>
+        </div>
+        <div class="out"><span class="lbl">Mogelijk misgelopen omzet per maand</span><span class="num" id="uitkomst"></span><p class="sum" id="som"></p></div>
+      </div>
+    </div></section>
+
+    <section class="band sand"><div class="wrap">
+      <div class="head"><h2>Wat er voor je verandert</h2></div>
+      <div class="voordelen">
+        <div><h3>Je werkt door</h3><p>Aivy neemt op terwijl jij op het dak staat. Je hoeft niet naar beneden voor een telefoontje.</p></div>
+        <div><h3>Spoed valt op</h3><p>Een lekkage herkent Aivy meteen. Die beller krijgt andere vragen en komt bij jou bovenaan.</p></div>
+        <div><h3>Je belt gericht terug</h3><p>Je weet vooraf om welk dak het gaat, waar het is en hoe snel het moet.</p></div>
+        <div><h3>Je houdt je nummer</h3><p>Klanten bellen hetzelfde nummer als nu. Wij richten alles voor je in.</p></div>
+      </div>
+    </div></section>
+  </main>
+  <script src="/demo-assets/retell-3.0.5.js?v=1"></script>
+  <script src="/demo-assets/demo.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Prospects | Aivy CRM</title>
+  <link rel="icon" href="/logo.svg?v=20261224-2" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css?v=20261224-3" />
+  <link rel="stylesheet" href="/voice.css?v=20261224-1" />
+  <link rel="stylesheet" href="/demo-assets/demo.css?v=1" />
+</head>
+<body class="crm">
+  <header class="crm-top"><div class="wrap">
+    <span class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M27.5 31.2V19.8a10.2 10.2 0 1 0-3.1 7.3" fill="none" stroke="#dc4f2e" stroke-width="6.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27.5" cy="5.8" r="3.1" fill="#dc4f2e"/></svg><b>aivy</b></span>
+    <button class="link" id="uit">Uitloggen</button>
+  </div></header>
+  <main class="wrap">
+    <div id="waarschuwing" class="waarschuwing" hidden></div>
+    <section class="toevoegen">
+      <h1>Prospects</h1>
+      <form id="nieuw">
+        <div><label for="n-website">Website</label><input id="n-website" placeholder="dakbedrijfjansen.nl" autocomplete="off" /></div>
+        <div><label for="n-naam">Bedrijfsnaam <small>mag leeg als er een website is</small></label><input id="n-naam" autocomplete="off" maxlength="100" /></div>
+        <button class="btn main small" type="submit">Demo maken</button>
+      </form>
+      <details id="lijst">
+        <summary>Meerdere bedrijven tegelijk toevoegen</summary>
+        <p>Kopieer de rijen uit Excel, met de kopregel erbij, en plak ze hier. Aivy haalt bedrijf, website, telefoon en plaats eruit.</p>
+        <textarea id="plak" rows="6" aria-label="Lijst met bedrijven"></textarea>
+        <button class="btn line small" id="plak-knop" type="button">Lijst toevoegen</button>
+      </details>
+      <p class="melding" id="melding" role="status"></p>
+    </section>
+    <section>
+      <div class="filter">
+        <input type="search" id="zoek" placeholder="Zoek op naam of plaats" aria-label="Zoeken" />
+        <select id="fase-filter" aria-label="Filter op fase"><option value="">Alle fases</option></select>
+        <span id="aantal"></span>
+      </div>
+      <ul id="prospects"></ul>
+      <p id="leeg" hidden>Nog geen prospects. Vul hierboven een website in, dan staat de demo meestal binnen een halve minuut klaar.</p>
+    </section>
+  </main>
+  <dialog id="bewerk" aria-labelledby="b-titel">
+    <form id="b-form">
+      <header><h2 id="b-titel"></h2><button type="button" class="link" id="b-sluit">Sluiten</button></header>
+      <p class="fout" id="b-fout"></p>
+      <div id="b-velden"></div>
+      <p class="bron" id="b-bron"></p>
+      <footer>
+        <button class="btn main small" type="submit">Opslaan</button>
+        <button class="btn line small" type="button" id="b-opnieuw">Website opnieuw inlezen</button>
+        <button class="link rood" type="button" id="b-weg">Verwijderen</button>
+      </footer>
+    </form>
+  </dialog>
+  <script src="/demo-assets/crm.js?v=1"></script>
+</body>
+</html>
