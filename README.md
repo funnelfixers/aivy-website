@@ -30,3 +30,19 @@ Vervangen: zoek de id in de HTML en zet er een andere Unsplash-id voor in de pla
 - **Betalingen:** maak in Stripe een terugkerend product aan voor €99 EUR per maand excl. btw, met passende belastinginstellingen en maandelijkse opzegmogelijkheid. Gebruik de gecontroleerde *live* Stripe Payment Link als Railway-variabele `AIVY_VISIBILITY_PAYMENT_LINK` (`https://buy.stripe.com/...`). De server weigert testlinks en externe checkout-hosts. Checkout schakelt na herstart automatisch in. Controleer het bedrag, de termijn, btw en abonnementsvoorwaarden in Stripe vóór ingebruikname. Zet ook de Stripe-klantenportal en betaalbevestiging aan.
 - Zolang er geen betalingslink is ingesteld, toont de pagina een vrijblijvende aanmelding; er wordt niets afgeschreven.
 - De scan, geautomatiseerde website-optimalisatie, betalingstriggers, abonnementsopvolging en maandrapportage zijn nog niet geïmplementeerd; het rapport op de pagina bevat expliciet fictieve voorbeelddata. Regel ook bedrijfsgegevens, privacyverklaring en abonnementsvoorwaarden vóór commerciële lancering.
+
+## Prospect-CRM en persoonlijke demo's
+
+- `/crm`: lijst met prospects achter een wachtwoord. Vul een website in, of plak rijen uit Excel. De server leest de homepage en maximaal zes onderliggende pagina's, haalt er bedrijfsnaam, diensten, werkgebied, prijzen en dergelijke uit en zet een demo klaar. Alles is met de hand aan te passen; eigen aanpassingen blijven staan bij opnieuw inlezen.
+- `/demo/<code>`: de demo voor één bedrijf, met belknop (webcall), samenvatting na het gesprek en rekenschuifjes. De link is niet te raden en werkt zonder inloggen. Maximaal 20 gesprekken per demo en 100 in totaal per dag, 8 minuten per gesprek.
+- Er is één Retell-agent voor alle demo's. Per gesprek krijgt die de gegevens van het bedrijf mee. Een verbetering in het script geldt zo meteen voor elke demo.
+- `retell/prompt-demo.md` (gespreksscript) en `retell/prompt-websitelezer.md` (gegevens uit de website halen). Na een wijziging: `RETELL_API_KEY=... node retell/setup.js`.
+- Sites die automatisch uitlezen verbieden in robots.txt worden overgeslagen; die vul je zelf in.
+
+Nodig op Railway:
+
+| Wat | Waarvoor |
+| --- | --- |
+| `CRM_WACHTWOORD` | inloggen op `/crm`; zonder deze variabele staat het CRM uit |
+| `RETELL_API_KEY` | bellen en websites samenvatten; blijft op de server |
+| Volume (bijv. op `/data`) | bewaren van de prospectlijst; zonder volume is die weg bij elke deploy |
